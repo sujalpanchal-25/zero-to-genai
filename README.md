@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Data+Science+%26+Analytics+with+GenAI;Python+Powerhouse+100%25+Complete;NumPy+Ninja+100%25+Complete;Pandas+Playground+100%25+Complete;Visual+Intelligence+100%25+Complete;Excel+Intelligence+100%25+Complete;Power+BI+Prodigy+100%25+Complete;SQL+Intelligence+75%25+Complete;Learning+in+Public" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Data+Science+%26+Analytics+with+GenAI;Python+Powerhouse+100%25+Complete;NumPy+Ninja+100%25+Complete;Pandas+Playground+100%25+Complete;Visual+Intelligence+100%25+Complete;Excel+Intelligence+100%25+Complete;Power+BI+Prodigy+100%25+Complete;SQL+Intelligence+75%25+Complete;Machine+Learning+Unleashed+10%25+Complete;Learning+in+Public" alt="Typing SVG" />
 
 <br/>
 
@@ -19,6 +19,7 @@
 [![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org)
 [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io)
+[![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://jupyter.org)
 [![Status](https://img.shields.io/badge/Status-In%20Progress-6C63FF?style=for-the-badge&logo=gitbook&logoColor=white)]()
 [![License](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)](LICENSE)
@@ -39,7 +40,7 @@
 |---|---|
 | **Repo Name** | `zero-to-genai` |
 | **Short Description** | 🧠 My hands-on journey through Data Science, Analytics & GenAI — Python exercises, projects & more. |
-| **Topics / Tags** | `python` `data-science` `machine-learning` `generative-ai` `analytics` `excel` `power-bi` `power-query` `dax` `data-modeling` `star-schema` `business-intelligence` `sql` `postgresql` `relational-databases` `database-design` `subqueries` `indexing` `acid-transactions` `jsonb` `streamlit` `psycopg2` `etl` `numpy` `pandas` `matplotlib` `seaborn` `visualization` `oop` `learning-in-public` |
+| **Topics / Tags** | `python` `data-science` `machine-learning` `generative-ai` `analytics` `excel` `power-bi` `power-query` `dax` `data-modeling` `star-schema` `business-intelligence` `sql` `postgresql` `relational-databases` `database-design` `subqueries` `indexing` `acid-transactions` `jsonb` `streamlit` `psycopg2` `etl` `numpy` `pandas` `matplotlib` `seaborn` `visualization` `scikit-learn` `eda` `data-preprocessing` `feature-engineering` `feature-scaling` `one-hot-encoding` `oop` `learning-in-public` |
 
 ---
 
@@ -169,67 +170,78 @@
 │           ├── 📄 lamborghini-specifications-ready.csv ← Complete Technical Specs (Horsepower, Speed, Acceleration)
 │           └── 📄 lamborghini_car_specifications_dataset.csv ← Powertrain & Engineering Attributes
 │
-└── 🗄️ 7 SQL Intelligence/                        ← Relational Database Engineering, PostgreSQL Analytics & POS System (75% — In Progress)
-    ├── 🔍 3 PostgreSQL Logic & Clauses/          ← Core SQL Logic, Filtering & Sorting
-    │   └── 📜 Clauses.sql                        ← WHERE, ORDER BY, LIMIT, OFFSET, DISTINCT, BETWEEN, IN, ILIKE, GROUP BY, HAVING
-    │
-    ├── 🛠️ 4 Table Modification (ALTER)/          ← DDL Table Schema Alterations & Constraints
-    │   ├── 📜 Alter function.sql                 ← ADD/DROP Column, RENAME, TYPE changes, DEFAULT values, UNIQUE constraints
-    │   └── 📜 Alter_Function_2.sql               ← Schema Evolution, Phone Constraints & Active Status Updates
-    │
-    ├── ⚡ 5 PostgreSQL Functions & Expressions/   ← Built-in PostgreSQL Computational Engines
-    │   ├── 📊 Aggregation_Funx.sql               ← SUM, AVG, ROUND, COUNT, MIN, MAX calculations
-    │   ├── 🔀 Case_Funx.sql                      ← Conditional CASE WHEN expressions & dynamic category labeling
-    │   ├── 📅 Date_Time_Funx.sql                 ← CURRENT_DATE, NOW, EXTRACT (Year, Month, Week, Day, Hour, Quarter), AGE, DATE_TRUNC
-    │   ├── 🧮 MATH_fux.sql                       ← ABS, CEIL, FLOOR, ROUND, TRUNC, POWER, SQRT, MOD operations
-    │   └── 🔤 String_fux.sql                     ← LOWER, UPPER, LENGTH, SUBSTRING, LEFT, RIGHT, CONCAT, CONCAT_WS, REPLACE
-    │
-    ├── 🏋️ 6 Practice/                            ← Comprehensive PostgreSQL Hands-on Query Suite (12+ Topic Files)
-    │   ├── 📜 1_Basic_Filtering.sql              ← Boolean condition filtering & range checks
-    │   ├── 📜 2_Sorting_+_Pagination.sql         ← High-performance ordering & offset pagination
-    │   ├── 📜 3_ DISTINCT_BETWEEN_IN.sql         ← Discrete value filtering & interval selection
-    │   ├── 📜 5_GROUPBY_+_Aggregation.sql        ← Category grouping & aggregate metrics
-    │   ├── 📜 6_ILIKE.sql                        ← Case-insensitive pattern matching & regular string search
-    │   ├── 📜 7_CASE.sql                         ← Segment classification & conditional binning
-    │   ├── 📜 8_ALTER_TABLE.sql                  ← Table structure alteration exercises
-    │   ├── 📜 9_update_Funx.sql                  ← Data manipulation & column value updates
-    │   ├── 📜 10_String_funx.sql                 ← Advanced string slicing & normalization
-    │   ├── 📜 11_MATH_Funx.sql                   ← Mathematical functions & numeric conversions
-    │   ├── 📜 12_Date_timw_funx.sql              ← Date math, timestamp parsing & interval extraction
-    │   ├── 📜 13_Real_data_analysis_questions.sql← 15+ Real-world business data analysis scenarios & queries
-    │   ├── 🗃️ Practice.sql                       ← Full PostgreSQL Database Setup Script (20-record sample & queries)
-    │   └── 📕 Practice_Questions.pdf             ← Structured SQL Challenge & Question Bank Guide
-    │
-    ├── 🔗 7 Table Relationships & keys/          ← Relational Database Design, Normalization & Joins
-    │   ├── 📜 1_implement_of_Relationships.sql   ← Entity schema design (customers, products, locations) with PRIMARY KEYs & data seeds
-    │   ├── 📜 2_implement_of_Relationships.sql   ← Fact table design (sales) with FOREIGN KEY constraints, CHECK constraints & transactions
-    │   ├── 📜 3_Relationship_types.sql           ← Multi-table INNER JOIN queries, table aliases, entity bridges & multi-level aggregations
-    │   ├── 📜 4_Existing_Table_Foreign_Key.sql   ← Retrofitting FOREIGN KEY constraints onto existing tables (`cus_profile`) via ALTER TABLE
-    │   └── 📜 5_implement_join.sql               ← Comparative INNER JOIN & LEFT JOIN queries across entity tables
-    │
-    ├── 🔎 8 Subqueries/                          ← Nested, Derived & Correlated Queries
-    │   ├── 🗃️ 1_database_create.sql              ← 5-table realistic Courses/Sales DB (`locations`, `products`, `customers`, `customer_profiles`, `sales`)
-    │   ├── 📜 2_subqueries_1.sql                 ← DML subqueries (`INSERT ... NOT IN`, `SELECT ... IN`, `UPDATE ... IN`, `DELETE ... IN`)
-    │   └── 📜 2_subqueries_2.sql                 ← Scalar, `HAVING`, correlated `SELECT`, derived tables in `FROM`, `EXISTS`/`NOT EXISTS`
-    │
-    ├── ⚡ 9 Indexing & Views/                    ← Performance Tuning, Query Plans & Virtual Tables
-    │   ├── 📜 1_intro_of_indexing.sql            ← 100K-row benchmark, `EXPLAIN (ANALYZE, BUFFERS)`, B-Tree, `HASH` & `GIN` indexes
-    │   └── 📜 2_create_view_&_MATERIALIZED_VIEW.sql ← 2M-row `viewusers` dataset, standard `VIEW`, `MATERIALIZED VIEW` & `REFRESH`
-    │
-    ├── 🔒 10 Transaction & ACID/                 ← Transactional Integrity & Savepoints
-    │   └── 📜 1_ACID.sql                         ← Explicit `BEGIN`, `COMMIT`, `ROLLBACK`, `SAVEPOINT`, `ROLLBACK TO` & `RELEASE`
-    │
-    ├── 🧩 11 JSON & JSONB/                       ← Semi-Structured Document Storage in PostgreSQL
-    │   └── 📜 1_Json_&_JsonB.sql                 ← Adding `jsonb` columns, storing nested arrays/objects, `->`, `?` & `@>` operators
-    │
-    └── 🏪 12 Project 1/                          ← Smart Inventory & Billing System (PostgreSQL + CLI + Streamlit Web Suite)
-        ├── 🔌 Database.py                        ← PostgreSQL `psycopg2` connection manager (`Ecommerce` DB)
-        ├── 👥 customers.py                       ← `Customer` CRUD, `ILIKE` search, sales lookup & interactive CLI
-        ├── 📦 products.py                        ← `Product` catalog/inventory CRUD & interactive CLI
-        ├── 🧾 sales.py                           ← `Sale` orders, itemized billing & SQL analytical queries CLI
-        ├── 🛒 sales_items.py                     ← `SaleItem` line-item operations & bill total computation
-        ├── 💻 main.py                            ← Central terminal CLI hub unifying Customer, Product & Sales workflows
-        └── 🌐 app.py                             ← Full 5-page Streamlit & Altair POS, Billing & Analytics Web App (1,926 lines!)
+├── 🗄️ 7 SQL Intelligence/                        ← Relational Database Engineering, PostgreSQL Analytics & POS System (75% — In Progress)
+│   ├── 🔍 3 PostgreSQL Logic & Clauses/          ← Core SQL Logic, Filtering & Sorting
+│   │   └── 📜 Clauses.sql                        ← WHERE, ORDER BY, LIMIT, OFFSET, DISTINCT, BETWEEN, IN, ILIKE, GROUP BY, HAVING
+│   │
+│   ├── 🛠️ 4 Table Modification (ALTER)/          ← DDL Table Schema Alterations & Constraints
+│   │   ├── 📜 Alter function.sql                 ← ADD/DROP Column, RENAME, TYPE changes, DEFAULT values, UNIQUE constraints
+│   │   └── 📜 Alter_Function_2.sql               ← Schema Evolution, Phone Constraints & Active Status Updates
+│   │
+│   ├── ⚡ 5 PostgreSQL Functions & Expressions/   ← Built-in PostgreSQL Computational Engines
+│   │   ├── 📊 Aggregation_Funx.sql               ← SUM, AVG, ROUND, COUNT, MIN, MAX calculations
+│   │   ├── 🔀 Case_Funx.sql                      ← Conditional CASE WHEN expressions & dynamic category labeling
+│   │   ├── 📅 Date_Time_Funx.sql                 ← CURRENT_DATE, NOW, EXTRACT (Year, Month, Week, Day, Hour, Quarter), AGE, DATE_TRUNC
+│   │   ├── 🧮 MATH_fux.sql                       ← ABS, CEIL, FLOOR, ROUND, TRUNC, POWER, SQRT, MOD operations
+│   │   └── 🔤 String_fux.sql                     ← LOWER, UPPER, LENGTH, SUBSTRING, LEFT, RIGHT, CONCAT, CONCAT_WS, REPLACE
+│   │
+│   ├── 🏋️ 6 Practice/                            ← Comprehensive PostgreSQL Hands-on Query Suite (12+ Topic Files)
+│   │   ├── 📜 1_Basic_Filtering.sql              ← Boolean condition filtering & range checks
+│   │   ├── 📜 2_Sorting_+_Pagination.sql         ← High-performance ordering & offset pagination
+│   │   ├── 📜 3_ DISTINCT_BETWEEN_IN.sql         ← Discrete value filtering & interval selection
+│   │   ├── 📜 5_GROUPBY_+_Aggregation.sql        ← Category grouping & aggregate metrics
+│   │   ├── 📜 6_ILIKE.sql                        ← Case-insensitive pattern matching & regular string search
+│   │   ├── 📜 7_CASE.sql                         ← Segment classification & conditional binning
+│   │   ├── 📜 8_ALTER_TABLE.sql                  ← Table structure alteration exercises
+│   │   ├── 📜 9_update_Funx.sql                  ← Data manipulation & column value updates
+│   │   ├── 📜 10_String_funx.sql                 ← Advanced string slicing & normalization
+│   │   ├── 📜 11_MATH_Funx.sql                   ← Mathematical functions & numeric conversions
+│   │   ├── 📜 12_Date_timw_funx.sql              ← Date math, timestamp parsing & interval extraction
+│   │   ├── 📜 13_Real_data_analysis_questions.sql← 15+ Real-world business data analysis scenarios & queries
+│   │   ├── 🗃️ Practice.sql                       ← Full PostgreSQL Database Setup Script (20-record sample & queries)
+│   │   └── 📕 Practice_Questions.pdf             ← Structured SQL Challenge & Question Bank Guide
+│   │
+│   ├── 🔗 7 Table Relationships & keys/          ← Relational Database Design, Normalization & Joins
+│   │   ├── 📜 1_implement_of_Relationships.sql   ← Entity schema design (customers, products, locations) with PRIMARY KEYs & data seeds
+│   │   ├── 📜 2_implement_of_Relationships.sql   ← Fact table design (sales) with FOREIGN KEY constraints, CHECK constraints & transactions
+│   │   ├── 📜 3_Relationship_types.sql           ← Multi-table INNER JOIN queries, table aliases, entity bridges & multi-level aggregations
+│   │   ├── 📜 4_Existing_Table_Foreign_Key.sql   ← Retrofitting FOREIGN KEY constraints onto existing tables (`cus_profile`) via ALTER TABLE
+│   │   └── 📜 5_implement_join.sql               ← Comparative INNER JOIN & LEFT JOIN queries across entity tables
+│   │
+│   ├── 🔎 8 Subqueries/                          ← Nested, Derived & Correlated Queries
+│   │   ├── 🗃️ 1_database_create.sql              ← 5-table realistic Courses/Sales DB (`locations`, `products`, `customers`, `customer_profiles`, `sales`)
+│   │   ├── 📜 2_subqueries_1.sql                 ← DML subqueries (`INSERT ... NOT IN`, `SELECT ... IN`, `UPDATE ... IN`, `DELETE ... IN`)
+│   │   └── 📜 2_subqueries_2.sql                 ← Scalar, `HAVING`, correlated `SELECT`, derived tables in `FROM`, `EXISTS`/`NOT EXISTS`
+│   │
+│   ├── ⚡ 9 Indexing & Views/                    ← Performance Tuning, Query Plans & Virtual Tables
+│   │   ├── 📜 1_intro_of_indexing.sql            ← 100K-row benchmark, `EXPLAIN (ANALYZE, BUFFERS)`, B-Tree, `HASH` & `GIN` indexes
+│   │   └── 📜 2_create_view_&_MATERIALIZED_VIEW.sql ← 2M-row `viewusers` dataset, standard `VIEW`, `MATERIALIZED VIEW` & `REFRESH`
+│   │
+│   ├── 🔒 10 Transaction & ACID/                 ← Transactional Integrity & Savepoints
+│   │   └── 📜 1_ACID.sql                         ← Explicit `BEGIN`, `COMMIT`, `ROLLBACK`, `SAVEPOINT`, `ROLLBACK TO` & `RELEASE`
+│   │
+│   ├── 🧩 11 JSON & JSONB/                       ← Semi-Structured Document Storage in PostgreSQL
+│   │   └── 📜 1_Json_&_JsonB.sql                 ← Adding `jsonb` columns, storing nested arrays/objects, `->`, `?` & `@>` operators
+│   │
+│   └── 🏪 12 Project 1/                          ← Smart Inventory & Billing System (PostgreSQL + CLI + Streamlit Web Suite)
+│       ├── 🔌 Database.py                        ← PostgreSQL `psycopg2` connection manager (`Ecommerce` DB)
+│       ├── 👥 customers.py                       ← `Customer` CRUD, `ILIKE` search, sales lookup & interactive CLI
+│       ├── 📦 products.py                        ← `Product` catalog/inventory CRUD & interactive CLI
+│       ├── 🧾 sales.py                           ← `Sale` orders, itemized billing & SQL analytical queries CLI
+│       ├── 🛒 sales_items.py                     ← `SaleItem` line-item operations & bill total computation
+│       ├── 💻 main.py                            ← Central terminal CLI hub unifying Customer, Product & Sales workflows
+│       └── 🌐 app.py                             ← Full 5-page Streamlit & Altair POS, Billing & Analytics Web App (1,925 lines!)
+│
+└── 🤖 8 Machine Learning Unleashed/               ← Data Preprocessing, EDA & ML Feature Engineering (10% — In Progress)
+    └── 🧹 1 Data Preprocessing/                   ← Insurance Dataset Cleaning, EDA & Model Preparation
+        ├── ❓ 1_Question_File/
+        │   └── 📓 DataPreprocessingClass.ipynb  ← Guided Preprocessing & EDA Exercise Notebook (41 Cells)
+        ├── 💡 2_Answer_file/
+        │   └── 📓 DataPreprocessingClass_solutions.ipynb ← Complete Reference Solutions Notebook
+        ├── 🏋️ 3_Practice_file/
+        │   └── 📓 DataPreprocessingClass.ipynb  ← Hands-on Practice Notebook with Extended `children` Analysis (48 Cells)
+        └── 📊 Dataset/
+            └── 📄 insurance.csv                 ← Medical Insurance Cost Dataset (1,338 Records × 7 Columns)
 ```
 
 ---
@@ -379,10 +391,18 @@
   - Extracting values (`->`), checking key existence (`?`), and containment filtering (`@>`)
 - ✅ **Project 1: Smart Inventory & Billing System (`12 Project 1`)**:
   - Full-stack PostgreSQL (`psycopg2`) + OOP Python backend (`Customer`, `Product`, `Sale`, `SaleItem`)
-  - Interactive terminal CLI (`main.py`) & 1,926-line 5-page **Streamlit + Altair** POS, Inventory & Analytics Web Suite (`app.py`)
+  - Interactive terminal CLI (`main.py`) & 1,925-line 5-page **Streamlit + Altair** POS, Inventory & Analytics Web Suite (`app.py`)
 
-### 🤖 Upcoming Modules
-- ⏳ Machine Learning Unleashed
+### 🤖 Machine Learning Unleashed — 🔄 In Progress (10%)
+
+- ✅ **Data Preprocessing & Exploratory Data Analysis (`1 Data Preprocessing`)**:
+  - **Dataset Inspection & Cleaning**: Assessing shape, schema, summary stats, missing values (`isnull().sum()` / `isna().sum()`), and removing duplicates (`drop_duplicates()`) on `insurance.csv` (1,338 records × 7 columns)
+  - **Numerical EDA & Distributions**: Visualizing feature spread and skewness via `sns.histplot(..., kde=True)` and `sns.kdeplot()` for `age`, `bmi`, and right-skewed `charges`
+  - **Categorical EDA & Target Drivers**: Frequency tables (`value_counts()`), count plots (`smoker` split by `sex`), and box/bar analyses (`charges` vs. `sex`, `smoker`, `region`, and `children`)
+  - **Encoding & Feature Transformations**: One-Hot Encoding via `pd.get_dummies(..., drop_first=True)` to prevent the dummy variable trap, Label vs. One-Hot guidelines, and Log Transformation (`log1p()`) theory for skewed targets
+  - **Feature Scaling & Train-Test Split**: Standardizing numerical columns (`age`, `bmi`, `children`) with `StandardScaler` and splitting `X`/`y` (`80/20` via `train_test_split(random_state=42)`)
+
+### 🔮 Upcoming Modules
 - ⏳ Deep Learning Demystified
 - ⏳ Generative AI Revolution
 - ⏳ MLOps & Deployment
@@ -406,7 +426,7 @@
 | 📑 **Excel Intelligence** | `████████████████████` 100% | ✅ Completed |
 | 🟡 **Power BI Prodigy** | `████████████████████` 100% | ✅ Completed |
 | 🗄️ **SQL Intelligence** | `███████████████░░░░░` 75% | 🔄 In Progress |
-| 🤖 **Machine Learning Unleashed** | `░░░░░░░░░░░░░░░░░░░░` 0% | 🔜 Upcoming |
+| 🤖 **Machine Learning Unleashed** | `██░░░░░░░░░░░░░░░░░░` 10% | 🔄 In Progress |
 | 🧠 **Deep Learning Demystified** | `░░░░░░░░░░░░░░░░░░░░` 0% | 🔜 Upcoming |
 | 🧬 **Generative AI Revolution** | `░░░░░░░░░░░░░░░░░░░░` 0% | 🔜 Upcoming |
 | ⚙️ **MLOps & Deployment** | `░░░░░░░░░░░░░░░░░░░░` 0% | 🔜 Upcoming |
@@ -737,7 +757,7 @@ psql -U postgres -d postgres -f 1_database_create.sql
 
 ### 🏪 Smart Inventory & Billing System — SQL Intelligence Project 1
 
-> A full-stack **Point-of-Sale (POS), Inventory Management & Analytics Suite** powered by **PostgreSQL** (`psycopg2`), modular Python OOP classes, a terminal CLI (`main.py`), and a **1,926-line interactive Streamlit + Altair Web Dashboard** (`app.py`).
+> A full-stack **Point-of-Sale (POS), Inventory Management & Analytics Suite** powered by **PostgreSQL** (`psycopg2`), modular Python OOP classes, a terminal CLI (`main.py`), and a **1,925-line interactive Streamlit + Altair Web Dashboard** (`app.py`).
 
 **Features:**
 - 🔌 **PostgreSQL Backend & Modular OOP Layer**:
@@ -764,6 +784,25 @@ python main.py
 
 ---
 
+### 🧹 Insurance Cost Data Preprocessing & EDA — Machine Learning Unleashed
+
+> A complete end-to-end **Data Preprocessing, Exploratory Data Analysis (EDA) & Feature Engineering** workflow on the Medical Insurance dataset (`insurance.csv`, 1,338 records × 7 columns) preparing clean, encoded, and scaled inputs for Machine Learning models.
+
+**Features:**
+- 🩺 **Data Inspection & Cleaning**: Auditing shape, column dtypes, null counts (`isnull().sum()`), descriptive statistics, and duplicate detection/removal (`drop_duplicates()` removing 1 duplicate record)
+- 📊 **Distribution & Skewness EDA**: Plotting `histplot` and `kdeplot` across `age`, `bmi`, and right-skewed `charges` alongside Log Transformation (`log1p()`) guidance
+- 🔍 **Categorical & Target Analysis**: Evaluating frequency distributions and `charges` drivers across `sex`, `smoker`, `region`, and `children` (with extended `countplot`, `barplot`, and `boxplot` analysis in `3_Practice_file/DataPreprocessingClass.ipynb`)
+- ⚙️ **ML Feature Preparation**: One-Hot Encoding (`pd.get_dummies(..., drop_first=True)`), `StandardScaler` scaling on `age`, `bmi`, and `children`, and `80/20` train-test splitting (`train_test_split(..., random_state=42)`)
+- 📁 **Structured 3-Stage Workflow**: `1_Question_File` (41 cells), `2_Answer_file` (reference solutions), `3_Practice_file` (48-cell hands-on practice), and `Dataset/insurance.csv`
+
+```bash
+cd "8 Machine Learning Unleashed/1 Data Preprocessing"
+pip install numpy pandas matplotlib seaborn scikit-learn jupyter
+jupyter notebook
+```
+
+---
+
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -774,6 +813,7 @@ python main.py
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Altair](https://img.shields.io/badge/Altair-Vega--Lite-FF4B4B?style=for-the-badge&logo=python&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -803,7 +843,7 @@ python -m venv venv
 source venv/bin/activate      # On Windows: venv\Scripts\activate
 
 # 4. Install dependencies
-pip install numpy pandas colorama nicegui matplotlib seaborn streamlit altair psycopg2-binary
+pip install numpy pandas colorama nicegui matplotlib seaborn streamlit altair psycopg2-binary scikit-learn
 
 # 5. Run any exercise or project!
 # NumPy Web UI Project
@@ -811,6 +851,9 @@ python "2 Numpy Ninja/Project/main.py"
 
 # Smart Inventory & Billing System (PostgreSQL + Streamlit POS App)
 streamlit run "7 SQL Intelligence/12 Project 1/app.py"
+
+# Machine Learning Data Preprocessing Notebook
+jupyter notebook "8 Machine Learning Unleashed/1 Data Preprocessing/3_Practice_file/DataPreprocessingClass.ipynb"
 
 # Or execute SQL scripts in PostgreSQL / pgAdmin:
 # Open "7 SQL Intelligence/8 Subqueries/1_database_create.sql" in pgAdmin or run via psql
