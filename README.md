@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Data+Science+%26+Analytics+with+GenAI;Python+Powerhouse+100%25+Complete;NumPy+Ninja+100%25+Complete;Pandas+Playground+100%25+Complete;Visual+Intelligence+100%25+Complete;Excel+Intelligence+100%25+Complete;Power+BI+Prodigy+100%25+Complete;SQL+Intelligence+75%25+Complete;Machine+Learning+Unleashed+10%25+Complete;Learning+in+Public" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Data+Science+%26+Analytics+with+GenAI;Python+Powerhouse+100%25+Complete;NumPy+Ninja+100%25+Complete;Pandas+Playground+100%25+Complete;Visual+Intelligence+100%25+Complete;Excel+Intelligence+100%25+Complete;Power+BI+Prodigy+100%25+Complete;SQL+Intelligence+75%25+Complete;Machine+Learning+Unleashed+80%25+Complete;Learning+in+Public" alt="Typing SVG" />
 
 <br/>
 
@@ -20,6 +20,7 @@
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org)
 [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io)
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org)
+[![XGBoost](https://img.shields.io/badge/XGBoost-EC4E20?style=for-the-badge&logo=python&logoColor=white)](https://xgboost.readthedocs.io/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://jupyter.org)
 [![Status](https://img.shields.io/badge/Status-In%20Progress-6C63FF?style=for-the-badge&logo=gitbook&logoColor=white)]()
 [![License](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)](LICENSE)
@@ -40,7 +41,7 @@
 |---|---|
 | **Repo Name** | `zero-to-genai` |
 | **Short Description** | 🧠 My hands-on journey through Data Science, Analytics & GenAI — Python exercises, projects & more. |
-| **Topics / Tags** | `python` `data-science` `machine-learning` `generative-ai` `analytics` `excel` `power-bi` `power-query` `dax` `data-modeling` `star-schema` `business-intelligence` `sql` `postgresql` `relational-databases` `database-design` `subqueries` `indexing` `acid-transactions` `jsonb` `streamlit` `psycopg2` `etl` `numpy` `pandas` `matplotlib` `seaborn` `visualization` `scikit-learn` `eda` `data-preprocessing` `feature-engineering` `feature-scaling` `one-hot-encoding` `oop` `learning-in-public` |
+| **Topics / Tags** | `python` `data-science` `machine-learning` `generative-ai` `analytics` `excel` `power-bi` `power-query` `dax` `data-modeling` `star-schema` `business-intelligence` `sql` `postgresql` `relational-databases` `database-design` `subqueries` `indexing` `acid-transactions` `jsonb` `streamlit` `psycopg2` `etl` `numpy` `pandas` `matplotlib` `seaborn` `visualization` `scikit-learn` `xgboost` `scipy` `eda` `data-preprocessing` `feature-engineering` `feature-scaling` `one-hot-encoding` `linear-regression` `ridge-lasso` `logistic-regression` `knn` `naive-bayes` `decision-trees` `random-forest` `bagging` `boosting` `adaboost` `hyperparameter-tuning` `gridsearchcv` `randomizedsearchcv` `anova` `oop` `learning-in-public` |
 
 ---
 
@@ -232,16 +233,60 @@
 │       ├── 💻 main.py                            ← Central terminal CLI hub unifying Customer, Product & Sales workflows
 │       └── 🌐 app.py                             ← Full 5-page Streamlit & Altair POS, Billing & Analytics Web App (1,925 lines!)
 │
-└── 🤖 8 Machine Learning Unleashed/               ← Data Preprocessing, EDA & ML Feature Engineering (10% — In Progress)
-    └── 🧹 1 Data Preprocessing/                   ← Insurance Dataset Cleaning, EDA & Model Preparation
-        ├── ❓ 1_Question_File/
-        │   └── 📓 DataPreprocessingClass.ipynb  ← Guided Preprocessing & EDA Exercise Notebook (41 Cells)
-        ├── 💡 2_Answer_file/
-        │   └── 📓 DataPreprocessingClass_solutions.ipynb ← Complete Reference Solutions Notebook
-        ├── 🏋️ 3_Practice_file/
-        │   └── 📓 DataPreprocessingClass.ipynb  ← Hands-on Practice Notebook with Extended `children` Analysis (48 Cells)
-        └── 📊 Dataset/
-            └── 📄 insurance.csv                 ← Medical Insurance Cost Dataset (1,338 Records × 7 Columns)
+└── 🤖 8 Machine Learning Unleashed/               ← Supervised ML, Ensembles, Tuning & Streamlit Apps (80% — In Progress)
+    ├── 🧹 1_Data_Preprocessing/                  ← Insurance Dataset Cleaning, EDA & Model Preparation
+    │   ├── ❓ 1_Question_File/                   ← Guided Preprocessing & EDA Notebook (`DataPreprocessingClass.ipynb`, 41 Cells)
+    │   ├── 💡 2_Answer_file/                     ← Complete Reference Solutions (`DataPreprocessingClass_solutions.ipynb`)
+    │   ├── 🏋️ 3_Practice_file/                   ← Extended Hands-on Practice Notebook (`DataPreprocessingClass.ipynb`, 48 Cells)
+    │   └── 📊 Dataset/
+    │       ├── 📄 insurance.csv                  ← Medical Insurance Cost Dataset (1,338 Records × 7 Columns)
+    │       └── 📄 student-por.csv                ← Portuguese Student Performance Dataset (649 Records)
+    │
+    ├── 📈 2_Linear_Regression/                   ← Linear, Ridge, Lasso & Polynomial Regression
+    │   ├── 📓 Linear_RegressionQue.ipynb         ← Food Delivery Time Regression & Regularization Notebook (55 Cells)
+    │   ├── 📕 Linear Regression.pdf              ← Comprehensive Linear Regression Theory & Reference Guide
+    │   ├── 📄 Food_Delivery_Times.csv            ← Delivery Time Dataset (1,000 Orders × 9 Columns)
+    │   ├── 🏠 LinearRegression_HW/               ← USA Housing Price Prediction (`USA_Housing.csv`, 5,000 Rows, Ridge `GridSearchCV`)
+    │   ├── 🌐 Project/                           ← Streamlit Food Delivery Predictor (`app.py`, `Food_Delivery.pkl`)
+    │   └── 📦 Project 1/                         ← Tuned Ridge House Price Model (`usa_house_price_model.pkl`)
+    │
+    ├── 🎯 3_Logistic_Regression/                 ← Binary & Multi-Class Classification + ANOVA Selection
+    │   ├── 📓 logistic Que.ipynb & logistic_solutions.ipynb ← Personality Classification (99.75% Test Accuracy)
+    │   ├── 📁 Dataset/                           ← `personality_synthetic_dataset.csv` (20,000 Rows × 30 Columns)
+    │   ├── 🏥 Logisticc Regression HW/           ← Patient Medication Adherence (`patient_adherence_dataset.csv`, 5,000 Rows)
+    │   ├── 🌐 Project/                           ← Streamlit Personality Insights App (`app.py`, `personality_model*.pkl`)
+    │   └── 📦 Project 1/                         ← Patient Adherence Classifier Artifact (`model.pkl`)
+    │
+    ├── 📍 4_KNN/                                 ← K-Nearest Neighbors Classification & Regression
+    │   ├── 📓 KNN Classifier Que.ipynb & KNN_Classifier_Practice.ipynb ← Heart Disease Prediction (`heart.csv`, 303 Rows)
+    │   ├── ❤️ Heart Predict Project/             ← `heart_disease_model.pkl` & `heart_disease_model_scaler.pkl`
+    │   ├── 🎓 KNN Regression/                    ← Student GPA Prediction (`Student_performance_data.csv`, 2,392 Rows)
+    │   ├── 📦 Stu_perf_Project/                  ← `Student_Performance.pkl` & `student_scaler.pkl`
+    │   ├── 💼 KNN Regression HW/                 ← Salary vs. Experience Modeling (`Salary_dataset.csv`, 30 Rows)
+    │   └── 📦 Salary_Pred_Project/               ← Salary Prediction Practice & Model Artifacts (`work_Que.ipynb`)
+    │
+    ├── 🧮 5_Naive_Bayes/                         ← Probabilistic Classification with Gaussian Naive Bayes
+    │   ├── 📓 naivebayesproject.ipynb & naivebayesproject_prac.ipynb ← Loan Approval / Default Modeling + IQR Outlier Filtering
+    │   ├── 📄 loan_data.csv                      ← Loan Applicant & Credit Dataset (45,000 Rows × 14 Columns)
+    │   └── 📦 Load_pred_project/                 ← Exported `GaussianNB` Model (`Loan_pred.pkl`)
+    │
+    ├── 🌳 6_Decision_Tree/                       ← Decision Tree Classification, Regression & RandomizedSearchCV
+    │   ├── 🩺 Classification/                    ← Health Lifestyle (`health_lifestyle_dataset.csv`, 100K Rows) & `HW/` (`drug200(DT).csv`)
+    │   ├── 💰 Regression/                        ← CarDekho Car Prices (`cardekho_data (1).csv`, 301 Rows) & `HW/` (`USA_Housing.csv`)
+    │   └── 📦 Saved Project Models/              ← `Car_Price_Predict_Project/`, `Drug_Predict_Project/`, `Health_diases_yes_no_Project/`, `House_Price_predict_Project/`
+    │
+    ├── 🛵 7_Random Forest_(Bagging)/             ← `BiteClock-ML` Tuned Bagging Ensemble & Dark-Mode Streamlit App
+    │   ├── 🌐 app.py & model_utils.py            ← Interactive Food Delivery ETA Web App & Inference Pipeline
+    │   ├── 📓 model.ipynb & Random_Forest_Practice.ipynb ← Feature Selection (Correlation/ANOVA) & 100-Iter `RandomizedSearchCV`
+    │   ├── 📦 optimized_rf_model.pkl & label_encoders.pkl ← 781-Tree Tuned `RandomForestRegressor` & Categorical Encoders
+    │   ├── 📄 Food_Delivery_Times.csv            ← Delivery Time Dataset (1,000 Rows × 9 Columns)
+    │   ├── 📸 Assests/                           ← App Screenshots (`1.png`, `2.png`, `3.png`)
+    │   └── 📘 README.md & requirements.txt       ← Dedicated `BiteClock-ML` Project Documentation & Dependencies
+    │
+    └── 🚀 8_Boosting/                            ← Sequential Ensemble Boosting (AdaBoost & Tuned XGBoost)
+        ├── 📓 Boosting_prac.ipynb & Boosting_solution.ipynb ← Exam Score Prediction, ANOVA Selection & 1,458-Fit `GridSearchCV`
+        ├── 📄 Exam_Score_Prediction.csv          ← Student Exam Performance Dataset (20,000 Rows × 13 Columns)
+        └── 📦 model.pkl & label_encoder.pkl      ← Tuned `XGBRegressor` Artifact & Saved `LabelEncoder`
 ```
 
 ---
@@ -393,16 +438,36 @@
   - Full-stack PostgreSQL (`psycopg2`) + OOP Python backend (`Customer`, `Product`, `Sale`, `SaleItem`)
   - Interactive terminal CLI (`main.py`) & 1,925-line 5-page **Streamlit + Altair** POS, Inventory & Analytics Web Suite (`app.py`)
 
-### 🤖 Machine Learning Unleashed — 🔄 In Progress (10%)
+### 🤖 Machine Learning Unleashed — 🔄 In Progress (80%)
 
-- ✅ **Data Preprocessing & Exploratory Data Analysis (`1 Data Preprocessing`)**:
-  - **Dataset Inspection & Cleaning**: Assessing shape, schema, summary stats, missing values (`isnull().sum()` / `isna().sum()`), and removing duplicates (`drop_duplicates()`) on `insurance.csv` (1,338 records × 7 columns)
-  - **Numerical EDA & Distributions**: Visualizing feature spread and skewness via `sns.histplot(..., kde=True)` and `sns.kdeplot()` for `age`, `bmi`, and right-skewed `charges`
-  - **Categorical EDA & Target Drivers**: Frequency tables (`value_counts()`), count plots (`smoker` split by `sex`), and box/bar analyses (`charges` vs. `sex`, `smoker`, `region`, and `children`)
-  - **Encoding & Feature Transformations**: One-Hot Encoding via `pd.get_dummies(..., drop_first=True)` to prevent the dummy variable trap, Label vs. One-Hot guidelines, and Log Transformation (`log1p()`) theory for skewed targets
-  - **Feature Scaling & Train-Test Split**: Standardizing numerical columns (`age`, `bmi`, `children`) with `StandardScaler` and splitting `X`/`y` (`80/20` via `train_test_split(random_state=42)`)
+- ✅ **Data Preprocessing & Exploratory Data Analysis (`1_Data_Preprocessing`)**:
+  - Dataset inspection, null auditing (`isnull().sum()`), and duplicate removal (`drop_duplicates()`) on `insurance.csv` (1,338 × 7) alongside `student-por.csv` (649 rows)
+  - Distribution & skewness analysis (`histplot`, `kdeplot`, `log1p()` theory), categorical EDA (`countplot`, `barplot`, `boxplot`), One-Hot Encoding (`drop_first=True`), `StandardScaler`, and 80/20 `train_test_split`
+- ✅ **Linear, Ridge, Lasso & Polynomial Regression (`2_Linear_Regression`)**:
+  - Continuous target prediction on `Food_Delivery_Times.csv` (1,000 orders) and `USA_Housing.csv` (5,000 listings)
+  - Evaluating `MAE`, `MSE`, and `R²` across OLS `LinearRegression` (`R² = 0.9180`), `Ridge` (`GridSearchCV` best `alpha=1`, `R² = 0.9180`), `Lasso`, and Polynomial Regression
+  - Deployed interactive **Food Delivery Predictor** Streamlit app (`Project/app.py`) and saved housing price model (`Project 1/usa_house_price_model.pkl`)
+- ✅ **Logistic Regression & Statistical Feature Selection (`3_Logistic_Regression`)**:
+  - Multi-class personality classification (`Ambivert`, `Extrovert`, `Introvert`) on `personality_synthetic_dataset.csv` (20,000 × 30) using One-Way ANOVA (`f_oneway`) to filter from 29 to 26 predictive features — achieving **99.75% test accuracy**
+  - Binary medication adherence classification on `patient_adherence_dataset.csv` (5,000 rows, **62.90% accuracy**) with confusion matrices & classification reports
+  - Built 26-slider **Personality Insights** Streamlit app (`Project/app.py`)
+- ✅ **K-Nearest Neighbors — Classification & Regression (`4_KNN`)**:
+  - `KNeighborsClassifier` with `StandardScaler` on `heart.csv` (303 patients) and `k = 1..15` accuracy elbow analysis (`Heart Predict Project/`)
+  - `KNeighborsRegressor` on `Student_performance_data.csv` (2,392 students, ANOVA selection, `k=4`, `R² = 0.9046`) and `Salary_dataset.csv` (`k=3`, `R² = 0.9407` / `0.9503` in `Salary_Pred_Project`)
+- ✅ **Gaussian Naive Bayes (`5_Naive_Bayes`)**:
+  - Loan default risk classification on `loan_data.csv` (45,000 × 14) with `GaussianNB`, comparing raw baseline (**80.37% accuracy**) vs. IQR outlier-cleaned modeling (**85.16% accuracy**, exported to `Load_pred_project/Loan_pred.pkl`)
+- ✅ **Decision Trees & Hyperparameter Tuning (`6_Decision_Tree`)**:
+  - **Classification**: `DecisionTreeClassifier` + `RandomizedSearchCV` on `health_lifestyle_dataset.csv` (100,000 rows, improving accuracy from **61.48% → 75.07%**) and `drug200(DT).csv` (**100% tuned test accuracy**)
+  - **Regression**: `DecisionTreeRegressor` + `RandomizedSearchCV` on CarDekho used cars (`cardekho_data (1).csv`, tuned `R² = 0.9052`) and `USA_Housing.csv` (tuned `R² = 0.7955`)
+- ✅ **Random Forest Bagging — `BiteClock-ML` (`7_Random Forest_(Bagging)`)**:
+  - End-to-end bagging ensemble on `Food_Delivery_Times.csv` comparing Single Decision Tree (`R² = 0.49`) → Default Random Forest (`R² = 0.78`) → 100-iteration 5-fold `RandomizedSearchCV` 781-tree `RandomForestRegressor` (`R² = 0.79`, `MAE = 6.88 min`, `RMSE = 9.62 min`)
+  - Deployed as a dark-mode Streamlit web app (`app.py` + `model_utils.py`) with live model sidebar specs and ETA transit/prep breakdown
+- ✅ **Boosting — AdaBoost & Tuned XGBoost (`8_Boosting`)**:
+  - Predicting student scores on `Exam_Score_Prediction.csv` (20,000 × 13) with correlation & One-Way ANOVA feature selection
+  - Progressive benchmarking: `DecisionTreeRegressor` (`R² = 0.3986` / `0.3921`) → `AdaBoostRegressor` (`R² = 0.6730` / `0.6732`) → `XGBRegressor` (`R² = 0.6945` / `0.7004`) → 1,458-fit `GridSearchCV`-tuned `XGBRegressor` (`R² = 0.7310` / `0.7303`, `MAE = 7.95`)
 
 ### 🔮 Upcoming Modules
+- ⏳ Machine Learning (SVM, Clustering & PCA)
 - ⏳ Deep Learning Demystified
 - ⏳ Generative AI Revolution
 - ⏳ MLOps & Deployment
@@ -426,7 +491,7 @@
 | 📑 **Excel Intelligence** | `████████████████████` 100% | ✅ Completed |
 | 🟡 **Power BI Prodigy** | `████████████████████` 100% | ✅ Completed |
 | 🗄️ **SQL Intelligence** | `███████████████░░░░░` 75% | 🔄 In Progress |
-| 🤖 **Machine Learning Unleashed** | `██░░░░░░░░░░░░░░░░░░` 10% | 🔄 In Progress |
+| 🤖 **Machine Learning Unleashed** | `████████████████░░░░` 80% | 🔄 In Progress |
 | 🧠 **Deep Learning Demystified** | `░░░░░░░░░░░░░░░░░░░░` 0% | 🔜 Upcoming |
 | 🧬 **Generative AI Revolution** | `░░░░░░░░░░░░░░░░░░░░` 0% | 🔜 Upcoming |
 | ⚙️ **MLOps & Deployment** | `░░░░░░░░░░░░░░░░░░░░` 0% | 🔜 Upcoming |
@@ -784,7 +849,7 @@ python main.py
 
 ---
 
-### 🧹 Insurance Cost Data Preprocessing & EDA — Machine Learning Unleashed
+### 🧹 Insurance Cost Data Preprocessing & EDA — Machine Learning (`1_Data_Preprocessing`)
 
 > A complete end-to-end **Data Preprocessing, Exploratory Data Analysis (EDA) & Feature Engineering** workflow on the Medical Insurance dataset (`insurance.csv`, 1,338 records × 7 columns) preparing clean, encoded, and scaled inputs for Machine Learning models.
 
@@ -793,12 +858,107 @@ python main.py
 - 📊 **Distribution & Skewness EDA**: Plotting `histplot` and `kdeplot` across `age`, `bmi`, and right-skewed `charges` alongside Log Transformation (`log1p()`) guidance
 - 🔍 **Categorical & Target Analysis**: Evaluating frequency distributions and `charges` drivers across `sex`, `smoker`, `region`, and `children` (with extended `countplot`, `barplot`, and `boxplot` analysis in `3_Practice_file/DataPreprocessingClass.ipynb`)
 - ⚙️ **ML Feature Preparation**: One-Hot Encoding (`pd.get_dummies(..., drop_first=True)`), `StandardScaler` scaling on `age`, `bmi`, and `children`, and `80/20` train-test splitting (`train_test_split(..., random_state=42)`)
-- 📁 **Structured 3-Stage Workflow**: `1_Question_File` (41 cells), `2_Answer_file` (reference solutions), `3_Practice_file` (48-cell hands-on practice), and `Dataset/insurance.csv`
+- 📁 **Structured 3-Stage Workflow**: `1_Question_File` (41 cells), `2_Answer_file` (41 cells), `3_Practice_file` (48-cell hands-on practice), and `Dataset/` (`insurance.csv`, `student-por.csv`)
 
 ```bash
-cd "8 Machine Learning Unleashed/1 Data Preprocessing"
+cd "8 Machine Learning Unleashed/1_Data_Preprocessing"
 pip install numpy pandas matplotlib seaborn scikit-learn jupyter
 jupyter notebook
+```
+
+---
+
+### 🍔 Food Delivery Predictor & Housing Price Regressor — Linear & Ridge Regression (`2_Linear_Regression`)
+
+> A regression modeling module covering **OLS Linear Regression, Ridge, Lasso, and Polynomial Regression** on food delivery times and USA housing prices — featuring a custom **Streamlit Food Delivery Time Predictor** (`Project/app.py`).
+
+**Features:**
+- 🌐 **Interactive Streamlit App (`Project/app.py`)**: Predicts delivery ETAs from `Distance_km`, `Preparation_Time_min`, `Courier_Experience_yrs`, `Weather`, `Traffic_Level`, `Time_of_Day`, and `Vehicle_Type`, aligning dummy-encoded inputs to `Food_Delivery.pkl`'s `feature_names_in_`
+- 🏠 **USA Housing Price Modeling (`LinearRegression_HW`)**: Evaluates `LinearRegression` (`R² = 0.9180`) and `GridSearchCV`-tuned `Ridge(alpha=1)` (`R² = 0.9180`) on `USA_Housing.csv` (5,000 rows), exporting `Project 1/usa_house_price_model.pkl`
+- 📕 **Reference Material**: Includes `Linear Regression.pdf` alongside guided notebooks for regularization and polynomial feature exploration
+
+```bash
+cd "8 Machine Learning Unleashed/2_Linear_Regression/Project"
+pip install streamlit pandas scikit-learn
+streamlit run app.py
+```
+
+---
+
+### 🧠 Personality Insights & Patient Adherence Classifier — Logistic Regression (`3_Logistic_Regression`)
+
+> A multi-class and binary **Logistic Regression** suite applying **One-Way ANOVA (`f_oneway`)** statistical feature selection, `StandardScaler`, and `LabelEncoder` — packaged into a 26-question dark-theme **Personality Insights Streamlit App**.
+
+**Features:**
+- 📊 **ANOVA-Driven Feature Selection**: Tested 29 behavioral traits across 20,000 rows (`personality_synthetic_dataset.csv`), dropping non-significant features (`emotional_stability`, `stress_handling`, `creativity`) and achieving **99.75% test accuracy** across `Ambivert`, `Extrovert`, and `Introvert`
+- 🌐 **Interactive 26-Slider Streamlit UI (`Project/app.py`)**: Organizes traits into 4 categories (*Social Behaviour*, *Thinking & Personal Traits*, *Lifestyle & Interests*, *Work & Decision Style*) with `predict_proba` top-class confidence metrics (`personality_model.pkl`, `personality_model_scaler.pkl`, `personality_model_label_encoder.pkl`)
+- 🏥 **Patient Adherence Homework (`Logisticc Regression HW`)**: Binary classification on `patient_adherence_dataset.csv` (5,000 records, **62.90% accuracy**, exported to `Project 1/model.pkl`)
+
+```bash
+cd "8 Machine Learning Unleashed/3_Logistic_Regression"
+jupyter notebook logistic_solutions.ipynb
+```
+
+---
+
+### 🎯 Heart Disease, Loan Default & Decision Tree Suite — KNN, Naive Bayes & Trees (`4_KNN`, `5_Naive_Bayes`, `6_Decision_Tree`)
+
+> A multi-algorithm supervised ML collection spanning **distance-based KNN**, **probabilistic Gaussian Naive Bayes**, and **hyperparameter-tuned Decision Trees** across 6 real-world classification and regression datasets.
+
+**Highlights:**
+- ❤️ **KNN Classification & Regression (`4_KNN`)**:
+  - Heart Disease Classifier (`heart.csv`, 303 patients, `StandardScaler` + `k=1..15` accuracy tuning → `Heart Predict Project/`)
+  - Student GPA Regressor (`Student_performance_data.csv`, 2,392 students, ANOVA feature selection, `k=4`, `R² = 0.9046` → `Stu_perf_Project/`) & Salary Regressor (`Salary_dataset.csv`, `k=3`, `R² = 0.9503` in `Salary_Pred_Project/`)
+- 💳 **Gaussian Naive Bayes Loan Default (`5_Naive_Bayes`)**:
+  - Modeled 45,000 loan records (`loan_data.csv`), demonstrating how IQR outlier removal lifted `GaussianNB` test accuracy from **80.37% → 85.16%** (`Load_pred_project/Loan_pred.pkl`)
+- 🌳 **Decision Trees with `RandomizedSearchCV` (`6_Decision_Tree`)**:
+  - **Classification**: Health Lifestyle risk (`health_lifestyle_dataset.csv`, 100,000 rows, tuned `75.07%` vs. `61.48%` baseline → `Health_diases_yes_no_Project/`) & Drug prescription (`drug200(DT).csv`, `100%` tuned test accuracy → `Drug_Predict_Project/`)
+  - **Regression**: CarDekho resale price (`cardekho_data (1).csv`, tuned `R² = 0.9052` → `Car_Price_Predict_Project/`) & USA Housing (`USA_Housing.csv`, tuned `R² = 0.7955` → `House_Price_predict_Project/`)
+
+```bash
+cd "8 Machine Learning Unleashed/6_Decision_Tree"
+jupyter notebook
+```
+
+---
+
+### 🛵 BiteClock (`BiteClock-ML`) — Food Delivery ETA Predictor (`7_Random Forest_(Bagging)`)
+
+> A production-styled dark-mode **Streamlit ML Web Application** powered by a **781-tree `RandomForestRegressor` Bagging ensemble** trained on `Food_Delivery_Times.csv` (`1,000` orders), with modular inference utilities (`model_utils.py`) and live sidebar model inspection.
+
+**Features & Model Progression:**
+- 🌲 **Ensemble Glow-Up (200-Order Test Split)**:
+  - Single `DecisionTreeRegressor`: `MAE = 10.56 min` | `RMSE = 15.06 min` | `R² = 0.49`
+  - Default `RandomForestRegressor`: `MAE = 7.06 min` | `RMSE = 10.01 min` | `R² = 0.78`
+  - **Tuned `RandomForestRegressor` (100-iter, 5-fold `RandomizedSearchCV`)**: `MAE = 6.88 min` | `RMSE = 9.62 min` | **`R² = 0.79`** (`n_estimators=781`, `max_depth=11`, `max_features=3`, `min_samples_split=3`, `min_samples_leaf=3`)
+- ⚡ **Live Streamlit Dashboard (`app.py` + `model_utils.py`)**: Displays total **Estimated Delivery Time**, **Preparation Time**, **Estimated Transit Time**, expandable input summaries, and sidebar `LabelEncoder` mappings
+- 📸 **Project Assets**: Dedicated [`README.md`](8%20Machine%20Learning%20Unleashed/7_Random%20Forest_%28Bagging%29/README.md), `.streamlit/config.toml`, `requirements.txt`, and UI screenshots in `Assests/`
+
+```bash
+cd "8 Machine Learning Unleashed/7_Random Forest_(Bagging)"
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+---
+
+### 🚀 Exam Score Predictor — AdaBoost & Tuned XGBoost (`8_Boosting`)
+
+> A sequential ensemble boosting workflow predicting student exam scores on `Exam_Score_Prediction.csv` (**20,000 records × 13 columns**) — systematically comparing Decision Trees, AdaBoost, default XGBoost, and **1,458-fit `GridSearchCV`-tuned XGBoost**.
+
+**Features & Benchmarks:**
+- 📊 **Correlation & One-Way ANOVA Selection**: Identified `study_hours` (`r ≈ 0.72`) and `class_attendance` (`r ≈ 0.31`) alongside ANOVA-significant factors (`sleep_quality`, `study_method`, `facility_rating`) while dropping non-significant features (`age`, `gender`, `internet_access`, `exam_difficulty`)
+- 📈 **Sequential Boosting Progression (Test Set)**:
+  - `DecisionTreeRegressor`: `MSE = 216.89` (`219.23` in practice) | `MAE = 11.70` | `R² = 0.3986` (`0.3921`)
+  - `AdaBoostRegressor`: `MSE = 117.94` (`117.85`) | `MAE = 8.88` (`8.87`) | `R² = 0.6730` (`0.6732`)
+  - Default `XGBRegressor`: `MSE = 110.18` (`108.04`) | `MAE = 8.45` (`8.35`) | `R² = 0.6945` (`0.7004`)
+  - **`GridSearchCV`-Tuned `XGBRegressor` (486 candidates × 3 folds)**: `MSE = 97.28` (`97.00`) | `MAE = 7.95` | **`R² = 0.7303` (`0.7310`)** (`n_estimators=100`, `learning_rate=0.1`, `max_depth=3`, `subsample=0.7`, `colsample_bytree=0.7`, `gamma=0`)
+- 💾 **Exported Artifacts**: Tuned model (`model.pkl`) and encoder (`label_encoder.pkl`)
+
+```bash
+cd "8 Machine Learning Unleashed/8_Boosting"
+pip install numpy pandas matplotlib seaborn scipy scikit-learn xgboost jupyter
+jupyter notebook Boosting_prac.ipynb
 ```
 
 ---
@@ -813,7 +973,9 @@ jupyter notebook
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Altair](https://img.shields.io/badge/Altair-Vega--Lite-FF4B4B?style=for-the-badge&logo=python&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC4E20?style=for-the-badge&logo=python&logoColor=white)
 ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -843,7 +1005,7 @@ python -m venv venv
 source venv/bin/activate      # On Windows: venv\Scripts\activate
 
 # 4. Install dependencies
-pip install numpy pandas colorama nicegui matplotlib seaborn streamlit altair psycopg2-binary scikit-learn
+pip install numpy pandas scipy colorama nicegui matplotlib seaborn streamlit altair psycopg2-binary scikit-learn xgboost
 
 # 5. Run any exercise or project!
 # NumPy Web UI Project
@@ -852,8 +1014,11 @@ python "2 Numpy Ninja/Project/main.py"
 # Smart Inventory & Billing System (PostgreSQL + Streamlit POS App)
 streamlit run "7 SQL Intelligence/12 Project 1/app.py"
 
+# BiteClock-ML Food Delivery ETA Predictor (Random Forest + Streamlit)
+streamlit run "8 Machine Learning Unleashed/7_Random Forest_(Bagging)/app.py"
+
 # Machine Learning Data Preprocessing Notebook
-jupyter notebook "8 Machine Learning Unleashed/1 Data Preprocessing/3_Practice_file/DataPreprocessingClass.ipynb"
+jupyter notebook "8 Machine Learning Unleashed/1_Data_Preprocessing/3_Practice_file/DataPreprocessingClass.ipynb"
 
 # Or execute SQL scripts in PostgreSQL / pgAdmin:
 # Open "7 SQL Intelligence/8 Subqueries/1_database_create.sql" in pgAdmin or run via psql
