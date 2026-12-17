@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Data+Science+%26+Analytics+with+GenAI;Python+Powerhouse+100%25+Complete;NumPy+Ninja+100%25+Complete;Pandas+Playground+100%25+Complete;Visual+Intelligence+100%25+Complete;Excel+Intelligence+100%25+Complete;Power+BI+Prodigy+100%25+Complete;SQL+Intelligence+100%25+Complete;Machine+Learning+Unleashed+80%25+Complete;Learning+in+Public" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Data+Science+%26+Analytics+with+GenAI;Python+Powerhouse+100%25+Complete;NumPy+Ninja+100%25+Complete;Pandas+Playground+100%25+Complete;Visual+Intelligence+100%25+Complete;Excel+Intelligence+100%25+Complete;Power+BI+Prodigy+100%25+Complete;SQL+Intelligence+100%25+Complete;Machine+Learning+Unleashed+100%25+Complete;Deep+Learning+Demystified+15%25+Complete;Learning+in+Public" alt="Typing SVG" />
 
 <br/>
 
@@ -21,6 +21,7 @@
 [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io)
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org)
 [![XGBoost](https://img.shields.io/badge/XGBoost-EC4E20?style=for-the-badge&logo=python&logoColor=white)](https://xgboost.readthedocs.io/)
+[![NLTK](https://img.shields.io/badge/NLTK-NLP-154f3c?style=for-the-badge&logo=python&logoColor=white)](https://www.nltk.org/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://jupyter.org)
 [![Status](https://img.shields.io/badge/Status-In%20Progress-6C63FF?style=for-the-badge&logo=gitbook&logoColor=white)]()
 [![License](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)](LICENSE)
@@ -41,7 +42,7 @@
 |---|---|
 | **Repo Name** | `zero-to-genai` |
 | **Short Description** | 🧠 My hands-on journey through Data Science, Analytics & GenAI — Python exercises, projects & more. |
-| **Topics / Tags** | `python` `data-science` `machine-learning` `generative-ai` `analytics` `excel` `power-bi` `power-query` `dax` `data-modeling` `star-schema` `business-intelligence` `sql` `postgresql` `relational-databases` `database-design` `subqueries` `indexing` `acid-transactions` `jsonb` `streamlit` `psycopg2` `etl` `numpy` `pandas` `matplotlib` `seaborn` `visualization` `scikit-learn` `xgboost` `scipy` `eda` `data-preprocessing` `feature-engineering` `feature-scaling` `one-hot-encoding` `linear-regression` `ridge-lasso` `logistic-regression` `knn` `naive-bayes` `decision-trees` `random-forest` `bagging` `boosting` `adaboost` `hyperparameter-tuning` `gridsearchcv` `randomizedsearchcv` `anova` `oop` `learning-in-public` |
+| **Topics / Tags** | `python` `data-science` `machine-learning` `generative-ai` `analytics` `excel` `power-bi` `power-query` `dax` `data-modeling` `star-schema` `business-intelligence` `sql` `postgresql` `relational-databases` `database-design` `subqueries` `indexing` `acid-transactions` `jsonb` `streamlit` `psycopg2` `etl` `numpy` `pandas` `matplotlib` `seaborn` `visualization` `scikit-learn` `xgboost` `scipy` `nltk` `eda` `data-preprocessing` `feature-engineering` `feature-scaling` `one-hot-encoding` `linear-regression` `ridge-lasso` `logistic-regression` `knn` `naive-bayes` `decision-trees` `random-forest` `bagging` `boosting` `adaboost` `hyperparameter-tuning` `gridsearchcv` `randomizedsearchcv` `anova` `unsupervised-learning` `clustering` `kmeans` `dbscan` `nlp` `tfidf` `cosine-similarity` `recommender-system` `oop` `learning-in-public` |
 
 ---
 
@@ -233,7 +234,7 @@
 │       ├── 💻 main.py                            ← Central terminal CLI hub unifying Customer, Product & Sales workflows
 │       └── 🌐 app.py                             ← Full 5-page Streamlit & Altair POS, Billing & Analytics Web App (1,925 lines!)
 │
-└── 🤖 8 Machine Learning Unleashed/               ← Supervised ML, Ensembles, Tuning & Streamlit Apps (80% — In Progress)
+└── 🤖 8 Machine Learning Unleashed/               ← Supervised & Unsupervised ML, Ensembles, Clustering, NLP & Streamlit Apps (100% Complete)
     ├── 🧹 1_Data_Preprocessing/                  ← Insurance Dataset Cleaning, EDA & Model Preparation
     │   ├── ❓ 1_Question_File/                   ← Guided Preprocessing & EDA Notebook (`DataPreprocessingClass.ipynb`, 41 Cells)
     │   ├── 💡 2_Answer_file/                     ← Complete Reference Solutions (`DataPreprocessingClass_solutions.ipynb`)
@@ -283,10 +284,19 @@
     │   ├── 📸 Assests/                           ← App Screenshots (`1.png`, `2.png`, `3.png`)
     │   └── 📘 README.md & requirements.txt       ← Dedicated `BiteClock-ML` Project Documentation & Dependencies
     │
-    └── 🚀 8_Boosting/                            ← Sequential Ensemble Boosting (AdaBoost & Tuned XGBoost)
-        ├── 📓 Boosting_prac.ipynb & Boosting_solution.ipynb ← Exam Score Prediction, ANOVA Selection & 1,458-Fit `GridSearchCV`
-        ├── 📄 Exam_Score_Prediction.csv          ← Student Exam Performance Dataset (20,000 Rows × 13 Columns)
-        └── 📦 model.pkl & label_encoder.pkl      ← Tuned `XGBRegressor` Artifact & Saved `LabelEncoder`
+    ├── 🚀 8_Boosting/                            ← Sequential Ensemble Boosting (AdaBoost & Tuned XGBoost)
+    │   ├── 📓 Boosting_prac.ipynb & Boosting_solution.ipynb ← Exam Score Prediction, ANOVA Selection & 1,458-Fit `GridSearchCV`
+    │   ├── 📄 Exam_Score_Prediction.csv          ← Student Exam Performance Dataset (20,000 Rows × 13 Columns)
+    │   └── 📦 model.pkl & label_encoder.pkl      ← Tuned `XGBRegressor` Artifact & Saved `LabelEncoder`
+    │
+    ├── 🔍 9_K-Near_Neighbour_&_DBScan_clustering/ ← Unsupervised Clustering (K-Means vs. DBSCAN)
+    │   └── 📓 DBSCAN.ipynb                       ← Non-Linear `make_moons` Clustering Comparison & Scatter Visualization
+    │
+    └── 🎬 10_NLP/                                ← Natural Language Processing & Content-Based Movie Recommender
+        ├── 📓 Movie_Recomdation.ipynb            ← NLTK Tokenization/Lemmatization, TF-IDF (50K Features) & Cosine Similarity
+        └── 📁 Movie_Recommdation_system/         ← Movie Metadata & Exported Recommender Artifacts
+            ├── 📄 movies.csv                     ← TMDB Movie Metadata Dataset (4,803 Movies × 24 Columns)
+            └── 📦 df.pkl, indices.pkl, tfidf.pkl, tfidf_matrix.pkl ← Serialized DataFrame, Title Index & TF-IDF Matrix
 ```
 
 ---
@@ -438,7 +448,7 @@
   - Full-stack PostgreSQL (`psycopg2`) + OOP Python backend (`Customer`, `Product`, `Sale`, `SaleItem`)
   - Interactive terminal CLI (`main.py`) & 1,925-line 5-page **Streamlit + Altair** POS, Inventory & Analytics Web Suite (`app.py`)
 
-### 🤖 Machine Learning Unleashed — 🔄 In Progress (80%)
+### 🤖 Machine Learning Unleashed — ✅ 100% Complete!
 
 - ✅ **Data Preprocessing & Exploratory Data Analysis (`1_Data_Preprocessing`)**:
   - Dataset inspection, null auditing (`isnull().sum()`), and duplicate removal (`drop_duplicates()`) on `insurance.csv` (1,338 × 7) alongside `student-por.csv` (649 rows)
@@ -465,10 +475,17 @@
 - ✅ **Boosting — AdaBoost & Tuned XGBoost (`8_Boosting`)**:
   - Predicting student scores on `Exam_Score_Prediction.csv` (20,000 × 13) with correlation & One-Way ANOVA feature selection
   - Progressive benchmarking: `DecisionTreeRegressor` (`R² = 0.3986` / `0.3921`) → `AdaBoostRegressor` (`R² = 0.6730` / `0.6732`) → `XGBRegressor` (`R² = 0.6945` / `0.7004`) → 1,458-fit `GridSearchCV`-tuned `XGBRegressor` (`R² = 0.7310` / `0.7303`, `MAE = 7.95`)
+- ✅ **Unsupervised Clustering — K-Means & DBSCAN (`9_K-Near_Neighbour_&_DBScan_clustering`)**:
+  - Generated synthetic non-linear crescent data (`make_moons`, 500 samples, `noise=0.05`) and compared centroid-based `KMeans(n_clusters=2)` vs. density-based `DBSCAN(eps=0.2, min_samples=5)` via side-by-side Matplotlib cluster plots
+- ✅ **Natural Language Processing & Movie Recommender (`10_NLP`)**:
+  - Tokenization (`sent_tokenize`, `word_tokenize` via `punkt_tab`), regex punctuation stripping, NLTK stopword removal & `WordNetLemmatizer` text normalization across `movies.csv` (4,803 raw → 4,772 clean movies)
+  - Built a 50,000-feature uni/bi-gram `TfidfVectorizer` + `linear_kernel` cosine-similarity recommender (`recommend(title, n=10)`) and serialized artifacts (`df.pkl`, `indices.pkl`, `tfidf.pkl`, `tfidf_matrix.pkl`)
+
+### 🧠 Deep Learning Demystified — 🔄 In Progress (15%)
+
+- 🔄 Currently in progress (15% complete)
 
 ### 🔮 Upcoming Modules
-- ⏳ Machine Learning (SVM, Clustering & PCA)
-- ⏳ Deep Learning Demystified
 - ⏳ Generative AI Revolution
 - ⏳ MLOps & Deployment
 - ⏳ Live Sessions
@@ -491,8 +508,8 @@
 | 📑 **Excel Intelligence** | `████████████████████` 100% | ✅ Completed |
 | 🟡 **Power BI Prodigy** | `████████████████████` 100% | ✅ Completed |
 | 🗄️ **SQL Intelligence** | `████████████████████` 100% | ✅ Completed |
-| 🤖 **Machine Learning Unleashed** | `████████████████░░░░` 80% | 🔄 In Progress |
-| 🧠 **Deep Learning Demystified** | `░░░░░░░░░░░░░░░░░░░░` 0% | 🔜 Upcoming |
+| 🤖 **Machine Learning Unleashed** | `████████████████████` 100% | ✅ Completed |
+| 🧠 **Deep Learning Demystified** | `███░░░░░░░░░░░░░░░░░` 15% | 🔄 In Progress |
 | 🧬 **Generative AI Revolution** | `░░░░░░░░░░░░░░░░░░░░` 0% | 🔜 Upcoming |
 | ⚙️ **MLOps & Deployment** | `░░░░░░░░░░░░░░░░░░░░` 0% | 🔜 Upcoming |
 | 🎙️ **Live Sessions** | `░░░░░░░░░░░░░░░░░░░░` 0% | 🔜 Upcoming |
@@ -963,6 +980,41 @@ jupyter notebook Boosting_prac.ipynb
 
 ---
 
+### 🔍 Unsupervised Clustering — K-Means vs. DBSCAN (`9_K-Near_Neighbour_&_DBScan_clustering`)
+
+> A hands-on unsupervised learning experiment comparing centroid-based **K-Means** against density-based **DBSCAN** clustering on non-linear two-moons geometry (`DBSCAN.ipynb`).
+
+**Features:**
+- 🌙 **Synthetic Non-Linear Benchmark**: Generates 500 two-moons data points via `make_moons(n_samples=500, noise=0.05, random_state=42)`
+- 📊 **Algorithm Comparison**: Evaluates `KMeans(n_clusters=2, random_state=42)` alongside density-based `DBSCAN(eps=0.2, min_samples=5)`
+- 🎨 **Side-by-Side Cluster Visualization**: Plots both cluster assignments in dual Matplotlib subplots (`figsize=(12, 5)`, `cmap='rainbow'`), highlighting DBSCAN's strength on arbitrarily shaped clusters
+
+```bash
+cd "8 Machine Learning Unleashed/9_K-Near_Neighbour_&_DBScan_clustering"
+pip install numpy matplotlib scikit-learn jupyter
+jupyter notebook DBSCAN.ipynb
+```
+
+---
+
+### 🎬 Content-Based Movie Recommendation System — NLP & TF-IDF (`10_NLP`)
+
+> An end-to-end **Natural Language Processing (NLP) & Content-Based Recommender Engine** built on TMDB movie metadata (`movies.csv`, **4,803 movies × 24 columns**) using **NLTK**, **TF-IDF vectorization**, and **cosine similarity (`linear_kernel`)**.
+
+**Features:**
+- ✂️ **NLTK Text Processing Pipeline**: Demonstrates `sent_tokenize` & `word_tokenize` (`punkt_tab`), filters missing `overview`/`genres` records (retaining **4,772** clean movies), merges `overview + genres + tagline` into `tags`, strips special characters with regex, removes English stopwords, and lemmatizes tokens via `WordNetLemmatizer`
+- 🔢 **TF-IDF Feature Extraction**: Vectorizes movie descriptions into a **`(4772, 50000)`** sparse matrix using `TfidfVectorizer(max_features=50000, ngram_range=(1, 2), stop_words='english')`
+- 🎯 **Cosine Similarity Recommendations (`recommend(title, n=10)`)**: Computes similarity scores with `sklearn.metrics.pairwise.linear_kernel` and ranks top-N matching titles (e.g., `"Avatar"` → *"The Inhabited Island"*, *"The Matrix"*, *"Apollo 18"*, *"Man of Steel"*)
+- 💾 **Exported Model Artifacts (`Movie_Recommdation_system/`)**: Saves `df.pkl`, `indices.pkl`, `tfidf.pkl`, and `tfidf_matrix.pkl` alongside `movies.csv` for downstream inference
+
+```bash
+cd "8 Machine Learning Unleashed/10_NLP"
+pip install numpy pandas matplotlib seaborn nltk scikit-learn jupyter
+jupyter notebook Movie_Recomdation.ipynb
+```
+
+---
+
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -976,6 +1028,7 @@ jupyter notebook Boosting_prac.ipynb
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-EC4E20?style=for-the-badge&logo=python&logoColor=white)
+![NLTK](https://img.shields.io/badge/NLTK-NLP-154f3c?style=for-the-badge&logo=python&logoColor=white)
 ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -1005,7 +1058,7 @@ python -m venv venv
 source venv/bin/activate      # On Windows: venv\Scripts\activate
 
 # 4. Install dependencies
-pip install numpy pandas scipy colorama nicegui matplotlib seaborn streamlit altair psycopg2-binary scikit-learn xgboost
+pip install numpy pandas scipy colorama nicegui matplotlib seaborn streamlit altair psycopg2-binary scikit-learn xgboost nltk
 
 # 5. Run any exercise or project!
 # NumPy Web UI Project
@@ -1016,6 +1069,9 @@ streamlit run "7 SQL Intelligence/12 Project 1/app.py"
 
 # BiteClock-ML Food Delivery ETA Predictor (Random Forest + Streamlit)
 streamlit run "8 Machine Learning Unleashed/7_Random Forest_(Bagging)/app.py"
+
+# Movie Recommendation System (NLP + TF-IDF)
+jupyter notebook "8 Machine Learning Unleashed/10_NLP/Movie_Recomdation.ipynb"
 
 # Machine Learning Data Preprocessing Notebook
 jupyter notebook "8 Machine Learning Unleashed/1_Data_Preprocessing/3_Practice_file/DataPreprocessingClass.ipynb"
