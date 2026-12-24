@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Data+Science+%26+Analytics+with+GenAI;Python+Powerhouse+100%25+Complete;NumPy+Ninja+100%25+Complete;Pandas+Playground+100%25+Complete;Visual+Intelligence+100%25+Complete;Excel+Intelligence+100%25+Complete;Power+BI+Prodigy+100%25+Complete;SQL+Intelligence+100%25+Complete;Machine+Learning+Unleashed+100%25+Complete;Deep+Learning+Demystified+15%25+Complete;Learning+in+Public" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Data+Science+%26+Analytics+with+GenAI;Python+Powerhouse+100%25+Complete;NumPy+Ninja+100%25+Complete;Pandas+Playground+100%25+Complete;Visual+Intelligence+100%25+Complete;Excel+Intelligence+100%25+Complete;Power+BI+Prodigy+100%25+Complete;SQL+Intelligence+100%25+Complete;Machine+Learning+Unleashed+100%25+Complete;Deep+Learning+Demystified+80%25+Complete;Learning+in+Public" alt="Typing SVG" />
 
 <br/>
 
@@ -22,6 +22,8 @@
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org)
 [![XGBoost](https://img.shields.io/badge/XGBoost-EC4E20?style=for-the-badge&logo=python&logoColor=white)](https://xgboost.readthedocs.io/)
 [![NLTK](https://img.shields.io/badge/NLTK-NLP-154f3c?style=for-the-badge&logo=python&logoColor=white)](https://www.nltk.org/)
+[![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
+[![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)](https://keras.io/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://jupyter.org)
 [![Status](https://img.shields.io/badge/Status-In%20Progress-6C63FF?style=for-the-badge&logo=gitbook&logoColor=white)]()
 [![License](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)](LICENSE)
@@ -42,7 +44,7 @@
 |---|---|
 | **Repo Name** | `zero-to-genai` |
 | **Short Description** | 🧠 My hands-on journey through Data Science, Analytics & GenAI — Python exercises, projects & more. |
-| **Topics / Tags** | `python` `data-science` `machine-learning` `generative-ai` `analytics` `excel` `power-bi` `power-query` `dax` `data-modeling` `star-schema` `business-intelligence` `sql` `postgresql` `relational-databases` `database-design` `subqueries` `indexing` `acid-transactions` `jsonb` `streamlit` `psycopg2` `etl` `numpy` `pandas` `matplotlib` `seaborn` `visualization` `scikit-learn` `xgboost` `scipy` `nltk` `eda` `data-preprocessing` `feature-engineering` `feature-scaling` `one-hot-encoding` `linear-regression` `ridge-lasso` `logistic-regression` `knn` `naive-bayes` `decision-trees` `random-forest` `bagging` `boosting` `adaboost` `hyperparameter-tuning` `gridsearchcv` `randomizedsearchcv` `anova` `unsupervised-learning` `clustering` `kmeans` `dbscan` `nlp` `tfidf` `cosine-similarity` `recommender-system` `oop` `learning-in-public` |
+| **Topics / Tags** | `python` `data-science` `machine-learning` `deep-learning` `generative-ai` `analytics` `excel` `power-bi` `power-query` `dax` `data-modeling` `star-schema` `business-intelligence` `sql` `postgresql` `relational-databases` `database-design` `subqueries` `indexing` `acid-transactions` `jsonb` `streamlit` `psycopg2` `etl` `numpy` `pandas` `matplotlib` `seaborn` `visualization` `scikit-learn` `xgboost` `scipy` `nltk` `tensorflow` `keras` `neural-networks` `ann` `cnn` `computer-vision` `image-classification` `data-augmentation` `rnn` `lstm` `gru` `sequence-modeling` `spam-classification` `eda` `data-preprocessing` `feature-engineering` `feature-scaling` `one-hot-encoding` `linear-regression` `ridge-lasso` `logistic-regression` `knn` `naive-bayes` `decision-trees` `random-forest` `bagging` `boosting` `adaboost` `hyperparameter-tuning` `gridsearchcv` `randomizedsearchcv` `anova` `unsupervised-learning` `clustering` `kmeans` `dbscan` `nlp` `tfidf` `cosine-similarity` `recommender-system` `oop` `learning-in-public` |
 
 ---
 
@@ -234,69 +236,89 @@
 │       ├── 💻 main.py                            ← Central terminal CLI hub unifying Customer, Product & Sales workflows
 │       └── 🌐 app.py                             ← Full 5-page Streamlit & Altair POS, Billing & Analytics Web App (1,925 lines!)
 │
-└── 🤖 8 Machine Learning Unleashed/               ← Supervised & Unsupervised ML, Ensembles, Clustering, NLP & Streamlit Apps (100% Complete)
-    ├── 🧹 1_Data_Preprocessing/                  ← Insurance Dataset Cleaning, EDA & Model Preparation
-    │   ├── ❓ 1_Question_File/                   ← Guided Preprocessing & EDA Notebook (`DataPreprocessingClass.ipynb`, 41 Cells)
-    │   ├── 💡 2_Answer_file/                     ← Complete Reference Solutions (`DataPreprocessingClass_solutions.ipynb`)
-    │   ├── 🏋️ 3_Practice_file/                   ← Extended Hands-on Practice Notebook (`DataPreprocessingClass.ipynb`, 48 Cells)
-    │   └── 📊 Dataset/
-    │       ├── 📄 insurance.csv                  ← Medical Insurance Cost Dataset (1,338 Records × 7 Columns)
-    │       └── 📄 student-por.csv                ← Portuguese Student Performance Dataset (649 Records)
+├── 🤖 8 Machine Learning Unleashed/               ← Supervised & Unsupervised ML, Ensembles, Clustering, NLP & Streamlit Apps (100% Complete)
+│   ├── 🧹 1_Data_Preprocessing/                  ← Insurance Dataset Cleaning, EDA & Model Preparation
+│   │   ├── ❓ 1_Question_File/                   ← Guided Preprocessing & EDA Notebook (`DataPreprocessingClass.ipynb`, 41 Cells)
+│   │   ├── 💡 2_Answer_file/                     ← Complete Reference Solutions (`DataPreprocessingClass_solutions.ipynb`)
+│   │   ├── 🏋️ 3_Practice_file/                   ← Extended Hands-on Practice Notebook (`DataPreprocessingClass.ipynb`, 48 Cells)
+│   │   └── 📊 Dataset/
+│   │       ├── 📄 insurance.csv                  ← Medical Insurance Cost Dataset (1,338 Records × 7 Columns)
+│   │       └── 📄 student-por.csv                ← Portuguese Student Performance Dataset (649 Records)
+│   │
+│   ├── 📈 2_Linear_Regression/                   ← Linear, Ridge, Lasso & Polynomial Regression
+│   │   ├── 📓 Linear_RegressionQue.ipynb         ← Food Delivery Time Regression & Regularization Notebook (55 Cells)
+│   │   ├── 📕 Linear Regression.pdf              ← Comprehensive Linear Regression Theory & Reference Guide
+│   │   ├── 📄 Food_Delivery_Times.csv            ← Delivery Time Dataset (1,000 Orders × 9 Columns)
+│   │   ├── 🏠 LinearRegression_HW/               ← USA Housing Price Prediction (`USA_Housing.csv`, 5,000 Rows, Ridge `GridSearchCV`)
+│   │   ├── 🌐 Project/                           ← Streamlit Food Delivery Predictor (`app.py`, `Food_Delivery.pkl`)
+│   │   └── 📦 Project 1/                         ← Tuned Ridge House Price Model (`usa_house_price_model.pkl`)
+│   │
+│   ├── 🎯 3_Logistic_Regression/                 ← Binary & Multi-Class Classification + ANOVA Selection
+│   │   ├── 📓 logistic Que.ipynb & logistic_solutions.ipynb ← Personality Classification (99.75% Test Accuracy)
+│   │   ├── 📁 Dataset/                           ← `personality_synthetic_dataset.csv` (20,000 Rows × 30 Columns)
+│   │   ├── 🏥 Logisticc Regression HW/           ← Patient Medication Adherence (`patient_adherence_dataset.csv`, 5,000 Rows)
+│   │   ├── 🌐 Project/                           ← Streamlit Personality Insights App (`app.py`, `personality_model*.pkl`)
+│   │   └── 📦 Project 1/                         ← Patient Adherence Classifier Artifact (`model.pkl`)
+│   │
+│   ├── 📍 4_KNN/                                 ← K-Nearest Neighbors Classification & Regression
+│   │   ├── 📓 KNN Classifier Que.ipynb & KNN_Classifier_Practice.ipynb ← Heart Disease Prediction (`heart.csv`, 303 Rows)
+│   │   ├── ❤️ Heart Predict Project/             ← `heart_disease_model.pkl` & `heart_disease_model_scaler.pkl`
+│   │   ├── 🎓 KNN Regression/                    ← Student GPA Prediction (`Student_performance_data.csv`, 2,392 Rows)
+│   │   ├── 📦 Stu_perf_Project/                  ← `Student_Performance.pkl` & `student_scaler.pkl`
+│   │   ├── 💼 KNN Regression HW/                 ← Salary vs. Experience Modeling (`Salary_dataset.csv`, 30 Rows)
+│   │   └── 📦 Salary_Pred_Project/               ← Salary Prediction Practice & Model Artifacts (`work_Que.ipynb`)
+│   │
+│   ├── 🧮 5_Naive_Bayes/                         ← Probabilistic Classification with Gaussian Naive Bayes
+│   │   ├── 📓 naivebayesproject.ipynb & naivebayesproject_prac.ipynb ← Loan Approval / Default Modeling + IQR Outlier Filtering
+│   │   ├── 📄 loan_data.csv                      ← Loan Applicant & Credit Dataset (45,000 Rows × 14 Columns)
+│   │   └── 📦 Load_pred_project/                 ← Exported `GaussianNB` Model (`Loan_pred.pkl`)
+│   │
+│   ├── 🌳 6_Decision_Tree/                       ← Decision Tree Classification, Regression & RandomizedSearchCV
+│   │   ├── 🩺 Classification/                    ← Health Lifestyle (`health_lifestyle_dataset.csv`, 100K Rows) & `HW/` (`drug200(DT).csv`)
+│   │   ├── 💰 Regression/                        ← CarDekho Car Prices (`cardekho_data (1).csv`, 301 Rows) & `HW/` (`USA_Housing.csv`)
+│   │   └── 📦 Saved Project Models/              ← `Car_Price_Predict_Project/`, `Drug_Predict_Project/`, `Health_diases_yes_no_Project/`, `House_Price_predict_Project/`
+│   │
+│   ├── 🛵 7_Random Forest_(Bagging)/             ← `BiteClock-ML` Tuned Bagging Ensemble & Dark-Mode Streamlit App
+│   │   ├── 🌐 app.py & model_utils.py            ← Interactive Food Delivery ETA Web App & Inference Pipeline
+│   │   ├── 📓 model.ipynb & Random_Forest_Practice.ipynb ← Feature Selection (Correlation/ANOVA) & 100-Iter `RandomizedSearchCV`
+│   │   ├── 📦 optimized_rf_model.pkl & label_encoders.pkl ← 781-Tree Tuned `RandomForestRegressor` & Categorical Encoders
+│   │   ├── 📄 Food_Delivery_Times.csv            ← Delivery Time Dataset (1,000 Rows × 9 Columns)
+│   │   ├── 📸 Assests/                           ← App Screenshots (`1.png`, `2.png`, `3.png`)
+│   │   └── 📘 README.md & requirements.txt       ← Dedicated `BiteClock-ML` Project Documentation & Dependencies
+│   │
+│   ├── 🚀 8_Boosting/                            ← Sequential Ensemble Boosting (AdaBoost & Tuned XGBoost)
+│   │   ├── 📓 Boosting_prac.ipynb & Boosting_solution.ipynb ← Exam Score Prediction, ANOVA Selection & 1,458-Fit `GridSearchCV`
+│   │   ├── 📄 Exam_Score_Prediction.csv          ← Student Exam Performance Dataset (20,000 Rows × 13 Columns)
+│   │   └── 📦 model.pkl & label_encoder.pkl      ← Tuned `XGBRegressor` Artifact & Saved `LabelEncoder`
+│   │
+│   ├── 🔍 9_K-Near_Neighbour_&_DBScan_clustering/ ← Unsupervised Clustering (K-Means vs. DBSCAN)
+│   │   └── 📓 DBSCAN.ipynb                       ← Non-Linear `make_moons` Clustering Comparison & Scatter Visualization
+│   │
+│   └── 🎬 10_NLP/                                ← Natural Language Processing & Content-Based Movie Recommender
+│       ├── 📓 Movie_Recomdation.ipynb            ← NLTK Tokenization/Lemmatization, TF-IDF (50K Features) & Cosine Similarity
+│       └── 📁 Movie_Recommdation_system/         ← Movie Metadata & Exported Recommender Artifacts
+│           ├── 📄 movies.csv                     ← TMDB Movie Metadata Dataset (4,803 Movies × 24 Columns)
+│           └── 📦 df.pkl, indices.pkl, tfidf.pkl, tfidf_matrix.pkl ← Serialized DataFrame, Title Index & TF-IDF Matrix
+│
+└── 🧠 9 Deep Learning Demystified/                ← Neural Networks, TensorFlow/Keras, CNNs & Sequence Models (80% — In Progress)
+    ├── 🌱 1_Introduction/                        ← TensorFlow & Keras Sequential API Fundamentals
+    │   └── 📓 DL_Tenserflow_Intro.ipynb          ← Iris Multi-Class Dense Network (`16 → 8 → 3`, SGD, 100 Epochs)
     │
-    ├── 📈 2_Linear_Regression/                   ← Linear, Ridge, Lasso & Polynomial Regression
-    │   ├── 📓 Linear_RegressionQue.ipynb         ← Food Delivery Time Regression & Regularization Notebook (55 Cells)
-    │   ├── 📕 Linear Regression.pdf              ← Comprehensive Linear Regression Theory & Reference Guide
-    │   ├── 📄 Food_Delivery_Times.csv            ← Delivery Time Dataset (1,000 Orders × 9 Columns)
-    │   ├── 🏠 LinearRegression_HW/               ← USA Housing Price Prediction (`USA_Housing.csv`, 5,000 Rows, Ridge `GridSearchCV`)
-    │   ├── 🌐 Project/                           ← Streamlit Food Delivery Predictor (`app.py`, `Food_Delivery.pkl`)
-    │   └── 📦 Project 1/                         ← Tuned Ridge House Price Model (`usa_house_price_model.pkl`)
+    ├── 🕸️ 2_ANN/                                 ← Artificial Neural Network Regression (Laptop Price Prediction)
+    │   ├── 📓 ANN_Practice_file.ipynb            ← 337-Feature One-Hot + `StandardScaler` + 5-Layer Dropout ANN (`R² = 0.8527`)
+    │   ├── 📄 laptop_price.csv                   ← Laptop Hardware & Pricing Dataset (1,303 Laptops × 13 Columns)
+    │   ├── 🧠 laptop_price_model.keras & .h5     ← Saved 70,145-Parameter Keras ANN Models
+    │   └── 📦 dropdowns.pkl, model_columns.pkl, scaler.pkl ← Serialized Inference Metadata & Feature Scaler
     │
-    ├── 🎯 3_Logistic_Regression/                 ← Binary & Multi-Class Classification + ANOVA Selection
-    │   ├── 📓 logistic Que.ipynb & logistic_solutions.ipynb ← Personality Classification (99.75% Test Accuracy)
-    │   ├── 📁 Dataset/                           ← `personality_synthetic_dataset.csv` (20,000 Rows × 30 Columns)
-    │   ├── 🏥 Logisticc Regression HW/           ← Patient Medication Adherence (`patient_adherence_dataset.csv`, 5,000 Rows)
-    │   ├── 🌐 Project/                           ← Streamlit Personality Insights App (`app.py`, `personality_model*.pkl`)
-    │   └── 📦 Project 1/                         ← Patient Adherence Classifier Artifact (`model.pkl`)
+    ├── 🖼️ 3_CNN/                                 ← Convolutional Neural Networks & Computer Vision (Fresh vs. Rotten Fruits)
+    │   ├── 📓 CNN_Que.ipynb & CNN_Que_practice.ipynb ← Guided & Completed Binary Fruit Classifier (`96.33%` Test Accuracy)
+    │   └── 🧠 fruit_classifier_model.keras, .h5 & fruits_classification_model.keras ← Saved CNN Models (11.17M Params)
     │
-    ├── 📍 4_KNN/                                 ← K-Nearest Neighbors Classification & Regression
-    │   ├── 📓 KNN Classifier Que.ipynb & KNN_Classifier_Practice.ipynb ← Heart Disease Prediction (`heart.csv`, 303 Rows)
-    │   ├── ❤️ Heart Predict Project/             ← `heart_disease_model.pkl` & `heart_disease_model_scaler.pkl`
-    │   ├── 🎓 KNN Regression/                    ← Student GPA Prediction (`Student_performance_data.csv`, 2,392 Rows)
-    │   ├── 📦 Stu_perf_Project/                  ← `Student_Performance.pkl` & `student_scaler.pkl`
-    │   ├── 💼 KNN Regression HW/                 ← Salary vs. Experience Modeling (`Salary_dataset.csv`, 30 Rows)
-    │   └── 📦 Salary_Pred_Project/               ← Salary Prediction Practice & Model Artifacts (`work_Que.ipynb`)
-    │
-    ├── 🧮 5_Naive_Bayes/                         ← Probabilistic Classification with Gaussian Naive Bayes
-    │   ├── 📓 naivebayesproject.ipynb & naivebayesproject_prac.ipynb ← Loan Approval / Default Modeling + IQR Outlier Filtering
-    │   ├── 📄 loan_data.csv                      ← Loan Applicant & Credit Dataset (45,000 Rows × 14 Columns)
-    │   └── 📦 Load_pred_project/                 ← Exported `GaussianNB` Model (`Loan_pred.pkl`)
-    │
-    ├── 🌳 6_Decision_Tree/                       ← Decision Tree Classification, Regression & RandomizedSearchCV
-    │   ├── 🩺 Classification/                    ← Health Lifestyle (`health_lifestyle_dataset.csv`, 100K Rows) & `HW/` (`drug200(DT).csv`)
-    │   ├── 💰 Regression/                        ← CarDekho Car Prices (`cardekho_data (1).csv`, 301 Rows) & `HW/` (`USA_Housing.csv`)
-    │   └── 📦 Saved Project Models/              ← `Car_Price_Predict_Project/`, `Drug_Predict_Project/`, `Health_diases_yes_no_Project/`, `House_Price_predict_Project/`
-    │
-    ├── 🛵 7_Random Forest_(Bagging)/             ← `BiteClock-ML` Tuned Bagging Ensemble & Dark-Mode Streamlit App
-    │   ├── 🌐 app.py & model_utils.py            ← Interactive Food Delivery ETA Web App & Inference Pipeline
-    │   ├── 📓 model.ipynb & Random_Forest_Practice.ipynb ← Feature Selection (Correlation/ANOVA) & 100-Iter `RandomizedSearchCV`
-    │   ├── 📦 optimized_rf_model.pkl & label_encoders.pkl ← 781-Tree Tuned `RandomForestRegressor` & Categorical Encoders
-    │   ├── 📄 Food_Delivery_Times.csv            ← Delivery Time Dataset (1,000 Rows × 9 Columns)
-    │   ├── 📸 Assests/                           ← App Screenshots (`1.png`, `2.png`, `3.png`)
-    │   └── 📘 README.md & requirements.txt       ← Dedicated `BiteClock-ML` Project Documentation & Dependencies
-    │
-    ├── 🚀 8_Boosting/                            ← Sequential Ensemble Boosting (AdaBoost & Tuned XGBoost)
-    │   ├── 📓 Boosting_prac.ipynb & Boosting_solution.ipynb ← Exam Score Prediction, ANOVA Selection & 1,458-Fit `GridSearchCV`
-    │   ├── 📄 Exam_Score_Prediction.csv          ← Student Exam Performance Dataset (20,000 Rows × 13 Columns)
-    │   └── 📦 model.pkl & label_encoder.pkl      ← Tuned `XGBRegressor` Artifact & Saved `LabelEncoder`
-    │
-    ├── 🔍 9_K-Near_Neighbour_&_DBScan_clustering/ ← Unsupervised Clustering (K-Means vs. DBSCAN)
-    │   └── 📓 DBSCAN.ipynb                       ← Non-Linear `make_moons` Clustering Comparison & Scatter Visualization
-    │
-    └── 🎬 10_NLP/                                ← Natural Language Processing & Content-Based Movie Recommender
-        ├── 📓 Movie_Recomdation.ipynb            ← NLTK Tokenization/Lemmatization, TF-IDF (50K Features) & Cosine Similarity
-        └── 📁 Movie_Recommdation_system/         ← Movie Metadata & Exported Recommender Artifacts
-            ├── 📄 movies.csv                     ← TMDB Movie Metadata Dataset (4,803 Movies × 24 Columns)
-            └── 📦 df.pkl, indices.pkl, tfidf.pkl, tfidf_matrix.pkl ← Serialized DataFrame, Title Index & TF-IDF Matrix
+    └── 🔁 4_RNN_LSTM_GRU/                        ← Recurrent Sequence Modeling & Text Classification (Email Spam Detection)
+        ├── 📓 EmailSpam.ipynb                    ← NLTK Cleaning + SimpleRNN (`97.75%`), LSTM (`98.32%`) & GRU (`98.61%`) Benchmark
+        ├── 📄 combined_data.csv                  ← Labeled Email Spam/Ham Dataset (83,448 Emails × 2 Columns)
+        ├── 🧠 gru_model.keras                    ← Exported Best-Performing GRU Sequence Classifier (`0.9869` Spam F1)
+        └── 📦 tokenizer.pkl, config.pkl, label_mapping.pkl ← Saved Tokenizer (`5,000` Vocab), Sequence Config & Label Map
 ```
 
 ---
@@ -481,9 +503,20 @@
   - Tokenization (`sent_tokenize`, `word_tokenize` via `punkt_tab`), regex punctuation stripping, NLTK stopword removal & `WordNetLemmatizer` text normalization across `movies.csv` (4,803 raw → 4,772 clean movies)
   - Built a 50,000-feature uni/bi-gram `TfidfVectorizer` + `linear_kernel` cosine-similarity recommender (`recommend(title, n=10)`) and serialized artifacts (`df.pkl`, `indices.pkl`, `tfidf.pkl`, `tfidf_matrix.pkl`)
 
-### 🧠 Deep Learning Demystified — 🔄 In Progress (15%)
+### 🧠 Deep Learning Demystified — 🔄 In Progress (80%)
 
-- 🔄 Currently in progress (15% complete)
+- ✅ **TensorFlow & Keras Fundamentals (`1_Introduction`)**:
+  - Built a multi-class `Sequential` Dense classifier (`16 → 8 → 3`, `ReLU` + `Softmax`, `SGD(learning_rate=0.01)`, `sparse_categorical_crossentropy`) on Seaborn's `iris` dataset with `StandardScaler` and an `80/20` split (`92.59%` training / `91.67%` validation accuracy over 100 epochs)
+- ✅ **Artificial Neural Networks — Laptop Price Regression (`2_ANN`)**:
+  - Preprocessed `laptop_price.csv` (**1,303 laptops × 13 columns**), cleaning `Ram`/`Weight`, one-hot encoding 7 categorical hardware specs into **337** input features, and scaling numerical columns with `StandardScaler`
+  - Trained a 70,145-parameter 5-layer `Dense` + `Dropout(0.2)` regressor (`128 → 128 → 64 → 32 → 1`, `Adam`, `EarlyStopping(patience=5)` stopping at epoch 37), achieving **`R² = 0.8527`** (`MAE = 181.73`, `MSE = 74,832.09`) and saving `.keras`/`.h5` models alongside `dropdowns.pkl`, `model_columns.pkl`, and `scaler.pkl`
+- ✅ **Convolutional Neural Networks — Fruit Freshness Classifier (`3_CNN`)**:
+  - Loaded Kaggle's `fruits-fresh-and-rotten-for-classification` image dataset (**10,901** train/validation images mapped from 6 classes into binary `fresh` vs. `rotten` + **2,698** test images resized to `224 × 224`), applying `[0, 1]` normalization and training-only data augmentation (`RandomFlip`, `RandomRotation`, `RandomZoom`)
+  - Built an 11,170,497-parameter 3-block `Conv2D(32→64→128)` + `BatchNormalization` + `MaxPooling2D` + `Dense(128)` + `Dropout(0.5)` CNN (`EarlyStopping(patience=3)`), achieving **`96.33%` test accuracy** (`0.0950` test loss) and saving `.keras`/`.h5` models
+- ✅ **Sequence Models (SimpleRNN, LSTM & GRU) — Email Spam Detection (`4_RNN_LSTM_GRU`)**:
+  - Cleaned `combined_data.csv` (**83,448 emails**) using lowercasing, punctuation/URL removal, NLTK tokenization, English stopword filtering, Keras `Tokenizer(num_words=5000)`, and `pad_sequences(maxlen=500)`
+  - Benchmarked `Embedding(5000, 32, mask_zero=True)` + `64`-unit recurrent models (`Adam`, `10` epochs) across 27,538 test emails: `SimpleRNN` (**97.75%** acc, `0.9786` F1) → `LSTM` (**98.32%** acc, `0.9841` F1) → **`GRU`** (**98.61%** acc, **`0.9869` Spam F1**), exporting `gru_model.keras`, `tokenizer.pkl`, `config.pkl`, and `label_mapping.pkl`
+- 🔄 *More Deep Learning topics & projects coming soon (80% complete)*
 
 ### 🔮 Upcoming Modules
 - ⏳ Generative AI Revolution
@@ -509,7 +542,7 @@
 | 🟡 **Power BI Prodigy** | `████████████████████` 100% | ✅ Completed |
 | 🗄️ **SQL Intelligence** | `████████████████████` 100% | ✅ Completed |
 | 🤖 **Machine Learning Unleashed** | `████████████████████` 100% | ✅ Completed |
-| 🧠 **Deep Learning Demystified** | `███░░░░░░░░░░░░░░░░░` 15% | 🔄 In Progress |
+| 🧠 **Deep Learning Demystified** | `████████████████░░░░` 80% | 🔄 In Progress |
 | 🧬 **Generative AI Revolution** | `░░░░░░░░░░░░░░░░░░░░` 0% | 🔜 Upcoming |
 | ⚙️ **MLOps & Deployment** | `░░░░░░░░░░░░░░░░░░░░` 0% | 🔜 Upcoming |
 | 🎙️ **Live Sessions** | `░░░░░░░░░░░░░░░░░░░░` 0% | 🔜 Upcoming |
@@ -1015,6 +1048,60 @@ jupyter notebook Movie_Recomdation.ipynb
 
 ---
 
+### 💻 Laptop Price Predictor — Artificial Neural Network (`2_ANN`)
+
+> A deep **Artificial Neural Network (ANN) Regression** pipeline built with **TensorFlow / Keras** on `laptop_price.csv` (**1,303 laptops × 13 columns**) to predict laptop retail prices (`Price_euros`), exporting serialized models and inference metadata.
+
+**Features:**
+- 🧹 **Hardware Feature Engineering**: Cleans `Ram` (`GB`) and `Weight` (`kg`) strings, drops `laptop_ID` and `Product`, one-hot encodes 7 categorical specifications (`Company`, `TypeName`, `ScreenResolution`, `Cpu`, `Memory`, `Gpu`, `OpSys`) into **337** input features, and scales numerical features with `StandardScaler`
+- 🧠 **5-Layer Dropout ANN (`70,145` Params)**: Sequential `Dense(128→128→64→32→1)` architecture with `ReLU` activations, `Dropout(0.2)` regularization, `Adam` optimizer, `MSE` loss, and `EarlyStopping(monitor='val_loss', patience=5)` (halting at epoch 37)
+- 📈 **Evaluation & Artifacts**: Reaches **`R² = 0.8527`** (`MAE = 181.73`, `MSE = 74,832.09`) on the 20% test split and exports `laptop_price_model.keras`, `laptop_price_model.h5`, `dropdowns.pkl`, `model_columns.pkl`, and `scaler.pkl`
+
+```bash
+cd "9 Deep Learning Demystified/2_ANN"
+pip install numpy pandas matplotlib seaborn scikit-learn tensorflow jupyter
+jupyter notebook ANN_Practice_file.ipynb
+```
+
+---
+
+### 🍎 Fresh vs. Rotten Fruit Classifier — Convolutional Neural Network (`3_CNN`)
+
+> A **Computer Vision binary image classification** pipeline powered by a multi-block **TensorFlow / Keras CNN** on Kaggle's `fruits-fresh-and-rotten-for-classification` dataset (**10,901** train/validation images + **2,698** test images).
+
+**Features:**
+- 🖼️ **Image Preprocessing & Augmentation**: Loads `224 × 224` RGB images in batches of 32 (`80/20` train/val split), normalizes pixels to `[0, 1]`, maps 6 fruit classes into binary `fresh (0)` vs. `rotten (1)` labels, and applies `RandomFlip('horizontal')`, `RandomRotation(0.2)`, and `RandomZoom(0.2)` to training data
+- 🔍 **3-Block Conv2D + BatchNorm Architecture (`11,170,497` Params)**: Stacked `Conv2D(32 → 64 → 128)` blocks with `BatchNormalization` and `MaxPooling2D(2, 2)`, followed by `Flatten()`, `Dense(128, relu)`, `BatchNormalization`, `Dropout(0.5)`, and `Dense(1, sigmoid)`
+- 🎯 **Test Performance & Saved Models**: Trained with `Adam`, `binary_crossentropy`, and `EarlyStopping(patience=3, restore_best_weights=True)` — achieving **`96.33%` test accuracy** (`0.0950` test loss) on 2,698 unseen test images (`fruit_classifier_model.keras`, `fruit_classifier_model.h5`, and baseline `fruits_classification_model.keras`)
+
+```bash
+cd "9 Deep Learning Demystified/3_CNN"
+pip install numpy pandas matplotlib seaborn tensorflow kagglehub jupyter
+jupyter notebook CNN_Que_practice.ipynb
+```
+
+---
+
+### 📧 Email Spam Classifier — SimpleRNN vs. LSTM vs. GRU (`4_RNN_LSTM_GRU`)
+
+> A large-scale **NLP Deep Learning sequence classification benchmark** comparing **SimpleRNN**, **LSTM**, and **GRU** architectures across **83,448 labeled emails** (`combined_data.csv`) to detect Spam vs. Ham messages.
+
+**Features:**
+- ✂️ **Text Cleaning & Sequence Pipeline**: Lowercases text, strips punctuation and URLs, tokenizes and filters English stopwords via **NLTK** (`punkt_tab`, `stopwords`), vectorizes the top **5,000** words with Keras `Tokenizer`, and zero-pads sequences to length **500** (`67/33` split → 27,538 test emails)
+- 📊 **Side-by-Side Architecture Benchmark (`Embedding(5000, 32, mask_zero=True)` + `64` Units, 10 Epochs)**:
+  - `SimpleRNN`: **97.75% Accuracy** | Spam Precision `0.9817` | Recall `0.9756` | F1 `0.9786`
+  - `LSTM`: **98.32% Accuracy** | Spam Precision `0.9821` | Recall `0.9861` | F1 `0.9841`
+  - **`GRU` (Best Model)**: **98.61% Accuracy** | Spam Precision `0.9826` | Recall **`0.9912`** | **Spam F1 `0.9869`**
+- 💾 **Exported Deployment Artifacts**: Saves the winning `gru_model.keras` alongside `tokenizer.pkl`, `config.pkl`, and `label_mapping.pkl`
+
+```bash
+cd "9 Deep Learning Demystified/4_RNN_LSTM_GRU"
+pip install numpy pandas matplotlib nltk scikit-learn tensorflow jupyter
+jupyter notebook EmailSpam.ipynb
+```
+
+---
+
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -1029,6 +1116,8 @@ jupyter notebook Movie_Recomdation.ipynb
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-EC4E20?style=for-the-badge&logo=python&logoColor=white)
 ![NLTK](https://img.shields.io/badge/NLTK-NLP-154f3c?style=for-the-badge&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
 ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -1058,7 +1147,7 @@ python -m venv venv
 source venv/bin/activate      # On Windows: venv\Scripts\activate
 
 # 4. Install dependencies
-pip install numpy pandas scipy colorama nicegui matplotlib seaborn streamlit altair psycopg2-binary scikit-learn xgboost nltk
+pip install numpy pandas scipy colorama nicegui matplotlib seaborn streamlit altair psycopg2-binary scikit-learn xgboost nltk tensorflow
 
 # 5. Run any exercise or project!
 # NumPy Web UI Project
@@ -1072,6 +1161,15 @@ streamlit run "8 Machine Learning Unleashed/7_Random Forest_(Bagging)/app.py"
 
 # Movie Recommendation System (NLP + TF-IDF)
 jupyter notebook "8 Machine Learning Unleashed/10_NLP/Movie_Recomdation.ipynb"
+
+# Laptop Price Predictor (ANN Regression)
+jupyter notebook "9 Deep Learning Demystified/2_ANN/ANN_Practice_file.ipynb"
+
+# Fruit Freshness Classifier (CNN Image Classification)
+jupyter notebook "9 Deep Learning Demystified/3_CNN/CNN_Que_practice.ipynb"
+
+# Email Spam Classifier (SimpleRNN vs. LSTM vs. GRU)
+jupyter notebook "9 Deep Learning Demystified/4_RNN_LSTM_GRU/EmailSpam.ipynb"
 
 # Machine Learning Data Preprocessing Notebook
 jupyter notebook "8 Machine Learning Unleashed/1_Data_Preprocessing/3_Practice_file/DataPreprocessingClass.ipynb"
