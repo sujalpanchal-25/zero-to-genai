@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Data+Science+%26+Analytics+with+GenAI;Python+Powerhouse+100%25+Complete;NumPy+Ninja+100%25+Complete;Pandas+Playground+100%25+Complete;Visual+Intelligence+100%25+Complete;Excel+Intelligence+100%25+Complete;Power+BI+Prodigy+100%25+Complete;SQL+Intelligence+100%25+Complete;Machine+Learning+Unleashed+100%25+Complete;Deep+Learning+Demystified+80%25+Complete;Learning+in+Public" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Data+Science+%26+Analytics+with+GenAI;Python+Powerhouse+100%25+Complete;NumPy+Ninja+100%25+Complete;Pandas+Playground+100%25+Complete;Visual+Intelligence+100%25+Complete;Excel+Intelligence+100%25+Complete;Power+BI+Prodigy+100%25+Complete;SQL+Intelligence+100%25+Complete;Machine+Learning+Unleashed+100%25+Complete;Deep+Learning+Demystified+100%25+Complete;Generative+AI+Revolution+2%25+Complete;Learning+in+Public" alt="Typing SVG" />
 
 <br/>
 
@@ -300,25 +300,29 @@
 │           ├── 📄 movies.csv                     ← TMDB Movie Metadata Dataset (4,803 Movies × 24 Columns)
 │           └── 📦 df.pkl, indices.pkl, tfidf.pkl, tfidf_matrix.pkl ← Serialized DataFrame, Title Index & TF-IDF Matrix
 │
-└── 🧠 9 Deep Learning Demystified/                ← Neural Networks, TensorFlow/Keras, CNNs & Sequence Models (80% — In Progress)
-    ├── 🌱 1_Introduction/                        ← TensorFlow & Keras Sequential API Fundamentals
-    │   └── 📓 DL_Tenserflow_Intro.ipynb          ← Iris Multi-Class Dense Network (`16 → 8 → 3`, SGD, 100 Epochs)
-    │
-    ├── 🕸️ 2_ANN/                                 ← Artificial Neural Network Regression (Laptop Price Prediction)
-    │   ├── 📓 ANN_Practice_file.ipynb            ← 337-Feature One-Hot + `StandardScaler` + 5-Layer Dropout ANN (`R² = 0.8527`)
-    │   ├── 📄 laptop_price.csv                   ← Laptop Hardware & Pricing Dataset (1,303 Laptops × 13 Columns)
-    │   ├── 🧠 laptop_price_model.keras & .h5     ← Saved 70,145-Parameter Keras ANN Models
-    │   └── 📦 dropdowns.pkl, model_columns.pkl, scaler.pkl ← Serialized Inference Metadata & Feature Scaler
-    │
-    ├── 🖼️ 3_CNN/                                 ← Convolutional Neural Networks & Computer Vision (Fresh vs. Rotten Fruits)
-    │   ├── 📓 CNN_Que.ipynb & CNN_Que_practice.ipynb ← Guided & Completed Binary Fruit Classifier (`96.33%` Test Accuracy)
-    │   └── 🧠 fruit_classifier_model.keras, .h5 & fruits_classification_model.keras ← Saved CNN Models (11.17M Params)
-    │
-    └── 🔁 4_RNN_LSTM_GRU/                        ← Recurrent Sequence Modeling & Text Classification (Email Spam Detection)
-        ├── 📓 EmailSpam.ipynb                    ← NLTK Cleaning + SimpleRNN (`97.75%`), LSTM (`98.32%`) & GRU (`98.61%`) Benchmark
-        ├── 📄 combined_data.csv                  ← Labeled Email Spam/Ham Dataset (83,448 Emails × 2 Columns)
-        ├── 🧠 gru_model.keras                    ← Exported Best-Performing GRU Sequence Classifier (`0.9869` Spam F1)
-        └── 📦 tokenizer.pkl, config.pkl, label_mapping.pkl ← Saved Tokenizer (`5,000` Vocab), Sequence Config & Label Map
+├── 🧠 9 Deep Learning Demystified/                ← Neural Networks, TensorFlow/Keras, CNNs & Sequence Models (100% Complete)
+│   ├── 🌱 1_Introduction/                        ← TensorFlow & Keras Sequential API Fundamentals
+│   │   └── 📓 DL_Tenserflow_Intro.ipynb          ← Iris Multi-Class Dense Network (`16 → 8 → 3`, SGD, 100 Epochs)
+│   │
+│   ├── 🕸️ 2_ANN/                                 ← Artificial Neural Network Regression (Laptop Price Prediction)
+│   │   ├── 📓 ANN_Practice_file.ipynb            ← 337-Feature One-Hot + `StandardScaler` + 5-Layer Dropout ANN (`R² = 0.8527`)
+│   │   ├── 📄 laptop_price.csv                   ← Laptop Hardware & Pricing Dataset (1,303 Laptops × 13 Columns)
+│   │   ├── 🧠 laptop_price_model.keras & .h5     ← Saved 70,145-Parameter Keras ANN Models
+│   │   └── 📦 dropdowns.pkl, model_columns.pkl, scaler.pkl ← Serialized Inference Metadata & Feature Scaler
+│   │
+│   ├── 🖼️ 3_CNN/                                 ← Convolutional Neural Networks & Computer Vision (Fresh vs. Rotten Fruits)
+│   │   ├── 📓 CNN_Que.ipynb & CNN_Que_practice.ipynb ← Guided & Completed Binary Fruit Classifier (`96.33%` Test Accuracy)
+│   │   └── 🧠 fruit_classifier_model.keras, .h5 & fruits_classification_model.keras ← Saved CNN Models (11.17M Params)
+│   │
+│   └── 🔁 4_RNN_LSTM_GRU/                        ← Recurrent Sequence Modeling & Text Classification (Email Spam Detection)
+│       ├── 📓 EmailSpam.ipynb                    ← NLTK Cleaning + SimpleRNN (`97.75%`), LSTM (`98.32%`) & GRU (`98.61%`) Benchmark
+│       ├── 📄 combined_data.csv                  ← Labeled Email Spam/Ham Dataset (83,448 Emails × 2 Columns)
+│       ├── 🧠 gru_model.keras                    ← Exported Best-Performing GRU Sequence Classifier (`0.9869` Spam F1)
+│       └── 📦 tokenizer.pkl, config.pkl, label_mapping.pkl ← Saved Tokenizer (`5,000` Vocab), Sequence Config & Label Map
+│
+└── 🧬 10 Generative Al Revolution/               ← Google Gemini API, Prompt Engineering & GenAI Apps (2% — In Progress)
+    ├── ⚡ MODULE - 1.0/                          ← First Gemini API Program (`google-genai`, `python-dotenv`, `gemini-3.1-flash-lite`)
+    └── 💬 MODULE - 1.1/                          ← Interactive CLI Prompt Loop (`main.py`)
 ```
 
 ---
@@ -503,7 +507,7 @@
   - Tokenization (`sent_tokenize`, `word_tokenize` via `punkt_tab`), regex punctuation stripping, NLTK stopword removal & `WordNetLemmatizer` text normalization across `movies.csv` (4,803 raw → 4,772 clean movies)
   - Built a 50,000-feature uni/bi-gram `TfidfVectorizer` + `linear_kernel` cosine-similarity recommender (`recommend(title, n=10)`) and serialized artifacts (`df.pkl`, `indices.pkl`, `tfidf.pkl`, `tfidf_matrix.pkl`)
 
-### 🧠 Deep Learning Demystified — 🔄 In Progress (80%)
+### 🧠 Deep Learning Demystified — ✅ 100% Complete!
 
 - ✅ **TensorFlow & Keras Fundamentals (`1_Introduction`)**:
   - Built a multi-class `Sequential` Dense classifier (`16 → 8 → 3`, `ReLU` + `Softmax`, `SGD(learning_rate=0.01)`, `sparse_categorical_crossentropy`) on Seaborn's `iris` dataset with `StandardScaler` and an `80/20` split (`92.59%` training / `91.67%` validation accuracy over 100 epochs)
@@ -516,10 +520,16 @@
 - ✅ **Sequence Models (SimpleRNN, LSTM & GRU) — Email Spam Detection (`4_RNN_LSTM_GRU`)**:
   - Cleaned `combined_data.csv` (**83,448 emails**) using lowercasing, punctuation/URL removal, NLTK tokenization, English stopword filtering, Keras `Tokenizer(num_words=5000)`, and `pad_sequences(maxlen=500)`
   - Benchmarked `Embedding(5000, 32, mask_zero=True)` + `64`-unit recurrent models (`Adam`, `10` epochs) across 27,538 test emails: `SimpleRNN` (**97.75%** acc, `0.9786` F1) → `LSTM` (**98.32%** acc, `0.9841` F1) → **`GRU`** (**98.61%** acc, **`0.9869` Spam F1**), exporting `gru_model.keras`, `tokenizer.pkl`, `config.pkl`, and `label_mapping.pkl`
-- 🔄 *More Deep Learning topics & projects coming soon (80% complete)*
+
+### 🧬 Generative AI Revolution — 🔄 In Progress (2%)
+
+- ✅ **Gemini API Basics (`MODULE - 1.0`)**:
+  - Built an introductory Python script (`main.py`) using the `google-genai` SDK (`genai.Client`) and `python-dotenv` to query `gemini-3.1-flash-lite`
+- ✅ **Interactive Prompt CLI (`MODULE - 1.1`)**:
+  - Implemented an interactive terminal prompt loop (`main.py`) accepting user input and printing formatted Gemini model responses
+- 🔄 *More Generative AI topics & projects coming soon (2% complete)*
 
 ### 🔮 Upcoming Modules
-- ⏳ Generative AI Revolution
 - ⏳ MLOps & Deployment
 - ⏳ Live Sessions
 
@@ -542,8 +552,8 @@
 | 🟡 **Power BI Prodigy** | `████████████████████` 100% | ✅ Completed |
 | 🗄️ **SQL Intelligence** | `████████████████████` 100% | ✅ Completed |
 | 🤖 **Machine Learning Unleashed** | `████████████████████` 100% | ✅ Completed |
-| 🧠 **Deep Learning Demystified** | `████████████████░░░░` 80% | 🔄 In Progress |
-| 🧬 **Generative AI Revolution** | `░░░░░░░░░░░░░░░░░░░░` 0% | 🔜 Upcoming |
+| 🧠 **Deep Learning Demystified** | `████████████████████` 100% | ✅ Completed |
+| 🧬 **Generative AI Revolution** | `█░░░░░░░░░░░░░░░░░░░` 2% | 🔄 In Progress |
 | ⚙️ **MLOps & Deployment** | `░░░░░░░░░░░░░░░░░░░░` 0% | 🔜 Upcoming |
 | 🎙️ **Live Sessions** | `░░░░░░░░░░░░░░░░░░░░` 0% | 🔜 Upcoming |
 
