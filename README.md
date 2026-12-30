@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Data+Science+%26+Analytics+with+GenAI;Python+Powerhouse+100%25+Complete;NumPy+Ninja+100%25+Complete;Pandas+Playground+100%25+Complete;Visual+Intelligence+100%25+Complete;Excel+Intelligence+100%25+Complete;Power+BI+Prodigy+100%25+Complete;SQL+Intelligence+100%25+Complete;Machine+Learning+Unleashed+100%25+Complete;Deep+Learning+Demystified+100%25+Complete;Generative+AI+Revolution+2%25+Complete;Learning+in+Public" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Data+Science+%26+Analytics+with+GenAI;Python+Powerhouse+100%25+Complete;NumPy+Ninja+100%25+Complete;Pandas+Playground+100%25+Complete;Visual+Intelligence+100%25+Complete;Excel+Intelligence+100%25+Complete;Power+BI+Prodigy+100%25+Complete;SQL+Intelligence+100%25+Complete;Machine+Learning+Unleashed+100%25+Complete;Deep+Learning+Demystified+100%25+Complete;Generative+AI+Revolution+5%25+Complete;Learning+in+Public" alt="Typing SVG" />
 
 <br/>
 
@@ -24,6 +24,8 @@
 [![NLTK](https://img.shields.io/badge/NLTK-NLP-154f3c?style=for-the-badge&logo=python&logoColor=white)](https://www.nltk.org/)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
 [![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)](https://keras.io/)
+[![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)](https://ai.google.dev/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://jupyter.org)
 [![Status](https://img.shields.io/badge/Status-In%20Progress-6C63FF?style=for-the-badge&logo=gitbook&logoColor=white)]()
 [![License](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)](LICENSE)
@@ -44,7 +46,7 @@
 |---|---|
 | **Repo Name** | `zero-to-genai` |
 | **Short Description** | 🧠 My hands-on journey through Data Science, Analytics & GenAI — Python exercises, projects & more. |
-| **Topics / Tags** | `python` `data-science` `machine-learning` `deep-learning` `generative-ai` `analytics` `excel` `power-bi` `power-query` `dax` `data-modeling` `star-schema` `business-intelligence` `sql` `postgresql` `relational-databases` `database-design` `subqueries` `indexing` `acid-transactions` `jsonb` `streamlit` `psycopg2` `etl` `numpy` `pandas` `matplotlib` `seaborn` `visualization` `scikit-learn` `xgboost` `scipy` `nltk` `tensorflow` `keras` `neural-networks` `ann` `cnn` `computer-vision` `image-classification` `data-augmentation` `rnn` `lstm` `gru` `sequence-modeling` `spam-classification` `eda` `data-preprocessing` `feature-engineering` `feature-scaling` `one-hot-encoding` `linear-regression` `ridge-lasso` `logistic-regression` `knn` `naive-bayes` `decision-trees` `random-forest` `bagging` `boosting` `adaboost` `hyperparameter-tuning` `gridsearchcv` `randomizedsearchcv` `anova` `unsupervised-learning` `clustering` `kmeans` `dbscan` `nlp` `tfidf` `cosine-similarity` `recommender-system` `oop` `learning-in-public` |
+| **Topics / Tags** | `python` `data-science` `machine-learning` `deep-learning` `generative-ai` `gemini-api` `google-genai` `fastapi` `chatbot` `prompt-engineering` `analytics` `excel` `power-bi` `power-query` `dax` `data-modeling` `star-schema` `business-intelligence` `sql` `postgresql` `relational-databases` `database-design` `subqueries` `indexing` `acid-transactions` `jsonb` `streamlit` `psycopg2` `etl` `numpy` `pandas` `matplotlib` `seaborn` `visualization` `scikit-learn` `xgboost` `scipy` `nltk` `tensorflow` `keras` `neural-networks` `ann` `cnn` `computer-vision` `image-classification` `data-augmentation` `rnn` `lstm` `gru` `sequence-modeling` `spam-classification` `eda` `data-preprocessing` `feature-engineering` `feature-scaling` `one-hot-encoding` `linear-regression` `ridge-lasso` `logistic-regression` `knn` `naive-bayes` `decision-trees` `random-forest` `bagging` `boosting` `adaboost` `hyperparameter-tuning` `gridsearchcv` `randomizedsearchcv` `anova` `unsupervised-learning` `clustering` `kmeans` `dbscan` `nlp` `tfidf` `cosine-similarity` `recommender-system` `oop` `learning-in-public` |
 
 ---
 
@@ -53,7 +55,7 @@
 ```
 📦 zero-to-genai
 │
-├── 🐍 1 Python Powerhouse/                       ← Python Fundamentals & Core Concepts
+├── 🐍 01 Python Powerhouse/                      ← Python Fundamentals & Core Concepts
 │   ├── 🔁 Loops in Python/
 │   │   ├── Excercise1.py – Excercise19.py         ← 19 exercises
 │   │   └── 📁 Project/
@@ -81,13 +83,13 @@
 │           └── 📁 File & Folder Handling/
 │               └── main.py                        ← Full CRUD File Manager CLI App
 │
-├── 🧮 2 Numpy Ninja/                             ← Numerical Computing & Matrix Operations
+├── 🧮 02 Numpy Ninja/                            ← Numerical Computing & Matrix Operations
 │   ├── 📚 Class 1 – 4/                           ← 12 Jupyter Notebooks (Questions, Solutions, Practice)
 │   └── 📁 Project/
 │       ├── ❌⭕ Tic_Tac_Toe.py                     ← NumPy Matrix-based CLI Game
 │       └── 🌐 main.py                             ← Interactive Web UI Tic Tac Toe (NumPy + NiceGUI)
 │
-├── 🐼 3 Pandas Playground/                        ← Data Manipulation & Analysis
+├── 🐼 03 Pandas Playground/                       ← Data Manipulation & Analysis
 │   ├── 📚 Class 1 – 9/                           ← 27 Jupyter Notebooks (Questions, Solutions, Practice)
 │   └── 📁 Project/                               ← Pandas Capstone Projects
 │       ├── 🎓 1/                                 ← Project 1: Student Performance Analytics (1M Rows)
@@ -98,7 +100,7 @@
 │           ├── 📓 practice_file(1).ipynb         ← Selection, Slicing & Filtering Notebook
 │           └── 📊 products-100.csv               ← Product Catalog Dataset (100 Rows)
 │
-├── 📊 4 Visual Intelligence Data Visualization/   ← Data Visualization with Matplotlib & Seaborn
+├── 📊 04 Visual Intelligence Data Visualization/  ← Data Visualization with Matplotlib & Seaborn
 │   ├── 🎨 Class 1/                               ← Matplotlib Fundamentals (Figure Anatomy, Line & Bar Plots)
 │   ├── 📈 Class 2/                               ← Seaborn Intro & Relational Plots (scatterplot, lineplot)
 │   ├── 📊 Class 3/                               ← Seaborn Categorical Plots (barplot, boxplot, violinplot, etc.)
@@ -108,7 +110,7 @@
 │   └── 📁 Project/                               ← Visual Intelligence Capstone Project
 │       └── 🍽️ Project_practice file.ipynb        ← Restaurant Tips Analytics (Seaborn & Matplotlib)
 │
-├── 📑 5 Excel Intelligence/                       ← Spreadsheet Analytics & Excel Intelligence
+├── 📑 05 Excel Intelligence/                      ← Spreadsheet Analytics & Excel Intelligence
 │   ├── 📚 Class 2 – 45/                           ← Hands-on Excel Practice Workbooks (Classes 2 to 45)
 │   ├── 🏏 Project1/                              ← Excel Capstone Project 1
 │   │   └── 📁 IPL Dashboard/                     ← IPL 2025 Analytics & Interactive Dashboard (.xlsx)
@@ -117,7 +119,7 @@
 │   └── 🛒 Project3 (Extra)/                      ← Excel Capstone Project 3
 │       └── 📁 Sales Dashboard/                   ← Superstore Sales Analytics & Interactive Dashboard (.xlsx)
 │
-├── 🟡 6 Power BI Prodigy/                         ← Business Intelligence, Data Modeling & Interactive Dashboards (100% Complete)
+├── 🟡 06 Power BI Prodigy/                        ← Business Intelligence, Data Modeling & Interactive Dashboards (100% Complete)
 │   ├── 📥 Phase 2 (Data Acquisition & Preparation)/
 │   │   └── 📁 Class 1/                           ← Power Query ETL, Transformations & Multi-Source Consolidation
 │   │       ├── 📊 ETL Process.xlsx               ← Ingestion & Transformation Dataset
@@ -174,22 +176,22 @@
 │           ├── 📄 lamborghini-specifications-ready.csv ← Complete Technical Specs (Horsepower, Speed, Acceleration)
 │           └── 📄 lamborghini_car_specifications_dataset.csv ← Powertrain & Engineering Attributes
 │
-├── 🗄️ 7 SQL Intelligence/                        ← Relational Database Engineering, PostgreSQL Analytics & POS System (100% Complete)
-│   ├── 🔍 3 PostgreSQL Logic & Clauses/          ← Core SQL Logic, Filtering & Sorting
+├── 🗄️ 07 SQL Intelligence/                       ← Relational Database Engineering, PostgreSQL Analytics & POS System (100% Complete)
+│   ├── 🔍 03 PostgreSQL Logic & Clauses/         ← Core SQL Logic, Filtering & Sorting
 │   │   └── 📜 Clauses.sql                        ← WHERE, ORDER BY, LIMIT, OFFSET, DISTINCT, BETWEEN, IN, ILIKE, GROUP BY, HAVING
 │   │
-│   ├── 🛠️ 4 Table Modification (ALTER)/          ← DDL Table Schema Alterations & Constraints
+│   ├── 🛠️ 04 Table Modification (ALTER)/         ← DDL Table Schema Alterations & Constraints
 │   │   ├── 📜 Alter function.sql                 ← ADD/DROP Column, RENAME, TYPE changes, DEFAULT values, UNIQUE constraints
 │   │   └── 📜 Alter_Function_2.sql               ← Schema Evolution, Phone Constraints & Active Status Updates
 │   │
-│   ├── ⚡ 5 PostgreSQL Functions & Expressions/   ← Built-in PostgreSQL Computational Engines
+│   ├── ⚡ 05 PostgreSQL Functions & Expressions/  ← Built-in PostgreSQL Computational Engines
 │   │   ├── 📊 Aggregation_Funx.sql               ← SUM, AVG, ROUND, COUNT, MIN, MAX calculations
 │   │   ├── 🔀 Case_Funx.sql                      ← Conditional CASE WHEN expressions & dynamic category labeling
 │   │   ├── 📅 Date_Time_Funx.sql                 ← CURRENT_DATE, NOW, EXTRACT (Year, Month, Week, Day, Hour, Quarter), AGE, DATE_TRUNC
 │   │   ├── 🧮 MATH_fux.sql                       ← ABS, CEIL, FLOOR, ROUND, TRUNC, POWER, SQRT, MOD operations
 │   │   └── 🔤 String_fux.sql                     ← LOWER, UPPER, LENGTH, SUBSTRING, LEFT, RIGHT, CONCAT, CONCAT_WS, REPLACE
 │   │
-│   ├── 🏋️ 6 Practice/                            ← Comprehensive PostgreSQL Hands-on Query Suite (12+ Topic Files)
+│   ├── 🏋️ 06 Practice/                           ← Comprehensive PostgreSQL Hands-on Query Suite (12+ Topic Files)
 │   │   ├── 📜 1_Basic_Filtering.sql              ← Boolean condition filtering & range checks
 │   │   ├── 📜 2_Sorting_+_Pagination.sql         ← High-performance ordering & offset pagination
 │   │   ├── 📜 3_ DISTINCT_BETWEEN_IN.sql         ← Discrete value filtering & interval selection
@@ -205,19 +207,19 @@
 │   │   ├── 🗃️ Practice.sql                       ← Full PostgreSQL Database Setup Script (20-record sample & queries)
 │   │   └── 📕 Practice_Questions.pdf             ← Structured SQL Challenge & Question Bank Guide
 │   │
-│   ├── 🔗 7 Table Relationships & keys/          ← Relational Database Design, Normalization & Joins
+│   ├── 🔗 07 Table Relationships & keys/         ← Relational Database Design, Normalization & Joins
 │   │   ├── 📜 1_implement_of_Relationships.sql   ← Entity schema design (customers, products, locations) with PRIMARY KEYs & data seeds
 │   │   ├── 📜 2_implement_of_Relationships.sql   ← Fact table design (sales) with FOREIGN KEY constraints, CHECK constraints & transactions
 │   │   ├── 📜 3_Relationship_types.sql           ← Multi-table INNER JOIN queries, table aliases, entity bridges & multi-level aggregations
 │   │   ├── 📜 4_Existing_Table_Foreign_Key.sql   ← Retrofitting FOREIGN KEY constraints onto existing tables (`cus_profile`) via ALTER TABLE
 │   │   └── 📜 5_implement_join.sql               ← Comparative INNER JOIN & LEFT JOIN queries across entity tables
 │   │
-│   ├── 🔎 8 Subqueries/                          ← Nested, Derived & Correlated Queries
+│   ├── 🔎 08 Subqueries/                         ← Nested, Derived & Correlated Queries
 │   │   ├── 🗃️ 1_database_create.sql              ← 5-table realistic Courses/Sales DB (`locations`, `products`, `customers`, `customer_profiles`, `sales`)
 │   │   ├── 📜 2_subqueries_1.sql                 ← DML subqueries (`INSERT ... NOT IN`, `SELECT ... IN`, `UPDATE ... IN`, `DELETE ... IN`)
 │   │   └── 📜 2_subqueries_2.sql                 ← Scalar, `HAVING`, correlated `SELECT`, derived tables in `FROM`, `EXISTS`/`NOT EXISTS`
 │   │
-│   ├── ⚡ 9 Indexing & Views/                    ← Performance Tuning, Query Plans & Virtual Tables
+│   ├── ⚡ 09 Indexing & Views/                   ← Performance Tuning, Query Plans & Virtual Tables
 │   │   ├── 📜 1_intro_of_indexing.sql            ← 100K-row benchmark, `EXPLAIN (ANALYZE, BUFFERS)`, B-Tree, `HASH` & `GIN` indexes
 │   │   └── 📜 2_create_view_&_MATERIALIZED_VIEW.sql ← 2M-row `viewusers` dataset, standard `VIEW`, `MATERIALIZED VIEW` & `REFRESH`
 │   │
@@ -236,8 +238,8 @@
 │       ├── 💻 main.py                            ← Central terminal CLI hub unifying Customer, Product & Sales workflows
 │       └── 🌐 app.py                             ← Full 5-page Streamlit & Altair POS, Billing & Analytics Web App (1,925 lines!)
 │
-├── 🤖 8 Machine Learning Unleashed/               ← Supervised & Unsupervised ML, Ensembles, Clustering, NLP & Streamlit Apps (100% Complete)
-│   ├── 🧹 1_Data_Preprocessing/                  ← Insurance Dataset Cleaning, EDA & Model Preparation
+├── 🤖 08 Machine Learning Unleashed/              ← Supervised & Unsupervised ML, Ensembles, Clustering, NLP & Streamlit Apps (100% Complete)
+│   ├── 🧹 01_Data_Preprocessing/                 ← Insurance Dataset Cleaning, EDA & Model Preparation
 │   │   ├── ❓ 1_Question_File/                   ← Guided Preprocessing & EDA Notebook (`DataPreprocessingClass.ipynb`, 41 Cells)
 │   │   ├── 💡 2_Answer_file/                     ← Complete Reference Solutions (`DataPreprocessingClass_solutions.ipynb`)
 │   │   ├── 🏋️ 3_Practice_file/                   ← Extended Hands-on Practice Notebook (`DataPreprocessingClass.ipynb`, 48 Cells)
@@ -245,7 +247,7 @@
 │   │       ├── 📄 insurance.csv                  ← Medical Insurance Cost Dataset (1,338 Records × 7 Columns)
 │   │       └── 📄 student-por.csv                ← Portuguese Student Performance Dataset (649 Records)
 │   │
-│   ├── 📈 2_Linear_Regression/                   ← Linear, Ridge, Lasso & Polynomial Regression
+│   ├── 📈 02_Linear_Regression/                  ← Linear, Ridge, Lasso & Polynomial Regression
 │   │   ├── 📓 Linear_RegressionQue.ipynb         ← Food Delivery Time Regression & Regularization Notebook (55 Cells)
 │   │   ├── 📕 Linear Regression.pdf              ← Comprehensive Linear Regression Theory & Reference Guide
 │   │   ├── 📄 Food_Delivery_Times.csv            ← Delivery Time Dataset (1,000 Orders × 9 Columns)
@@ -253,14 +255,14 @@
 │   │   ├── 🌐 Project/                           ← Streamlit Food Delivery Predictor (`app.py`, `Food_Delivery.pkl`)
 │   │   └── 📦 Project 1/                         ← Tuned Ridge House Price Model (`usa_house_price_model.pkl`)
 │   │
-│   ├── 🎯 3_Logistic_Regression/                 ← Binary & Multi-Class Classification + ANOVA Selection
+│   ├── 🎯 03_Logistic_Regression/                ← Binary & Multi-Class Classification + ANOVA Selection
 │   │   ├── 📓 logistic Que.ipynb & logistic_solutions.ipynb ← Personality Classification (99.75% Test Accuracy)
 │   │   ├── 📁 Dataset/                           ← `personality_synthetic_dataset.csv` (20,000 Rows × 30 Columns)
 │   │   ├── 🏥 Logisticc Regression HW/           ← Patient Medication Adherence (`patient_adherence_dataset.csv`, 5,000 Rows)
 │   │   ├── 🌐 Project/                           ← Streamlit Personality Insights App (`app.py`, `personality_model*.pkl`)
 │   │   └── 📦 Project 1/                         ← Patient Adherence Classifier Artifact (`model.pkl`)
 │   │
-│   ├── 📍 4_KNN/                                 ← K-Nearest Neighbors Classification & Regression
+│   ├── 📍 04_KNN/                                ← K-Nearest Neighbors Classification & Regression
 │   │   ├── 📓 KNN Classifier Que.ipynb & KNN_Classifier_Practice.ipynb ← Heart Disease Prediction (`heart.csv`, 303 Rows)
 │   │   ├── ❤️ Heart Predict Project/             ← `heart_disease_model.pkl` & `heart_disease_model_scaler.pkl`
 │   │   ├── 🎓 KNN Regression/                    ← Student GPA Prediction (`Student_performance_data.csv`, 2,392 Rows)
@@ -268,17 +270,17 @@
 │   │   ├── 💼 KNN Regression HW/                 ← Salary vs. Experience Modeling (`Salary_dataset.csv`, 30 Rows)
 │   │   └── 📦 Salary_Pred_Project/               ← Salary Prediction Practice & Model Artifacts (`work_Que.ipynb`)
 │   │
-│   ├── 🧮 5_Naive_Bayes/                         ← Probabilistic Classification with Gaussian Naive Bayes
+│   ├── 🧮 05_Naive_Bayes/                        ← Probabilistic Classification with Gaussian Naive Bayes
 │   │   ├── 📓 naivebayesproject.ipynb & naivebayesproject_prac.ipynb ← Loan Approval / Default Modeling + IQR Outlier Filtering
 │   │   ├── 📄 loan_data.csv                      ← Loan Applicant & Credit Dataset (45,000 Rows × 14 Columns)
 │   │   └── 📦 Load_pred_project/                 ← Exported `GaussianNB` Model (`Loan_pred.pkl`)
 │   │
-│   ├── 🌳 6_Decision_Tree/                       ← Decision Tree Classification, Regression & RandomizedSearchCV
+│   ├── 🌳 06_Decision_Tree/                      ← Decision Tree Classification, Regression & RandomizedSearchCV
 │   │   ├── 🩺 Classification/                    ← Health Lifestyle (`health_lifestyle_dataset.csv`, 100K Rows) & `HW/` (`drug200(DT).csv`)
 │   │   ├── 💰 Regression/                        ← CarDekho Car Prices (`cardekho_data (1).csv`, 301 Rows) & `HW/` (`USA_Housing.csv`)
 │   │   └── 📦 Saved Project Models/              ← `Car_Price_Predict_Project/`, `Drug_Predict_Project/`, `Health_diases_yes_no_Project/`, `House_Price_predict_Project/`
 │   │
-│   ├── 🛵 7_Random Forest_(Bagging)/             ← `BiteClock-ML` Tuned Bagging Ensemble & Dark-Mode Streamlit App
+│   ├── 🛵 07_Random Forest_(Bagging)/            ← `BiteClock-ML` Tuned Bagging Ensemble & Dark-Mode Streamlit App
 │   │   ├── 🌐 app.py & model_utils.py            ← Interactive Food Delivery ETA Web App & Inference Pipeline
 │   │   ├── 📓 model.ipynb & Random_Forest_Practice.ipynb ← Feature Selection (Correlation/ANOVA) & 100-Iter `RandomizedSearchCV`
 │   │   ├── 📦 optimized_rf_model.pkl & label_encoders.pkl ← 781-Tree Tuned `RandomForestRegressor` & Categorical Encoders
@@ -286,12 +288,12 @@
 │   │   ├── 📸 Assests/                           ← App Screenshots (`1.png`, `2.png`, `3.png`)
 │   │   └── 📘 README.md & requirements.txt       ← Dedicated `BiteClock-ML` Project Documentation & Dependencies
 │   │
-│   ├── 🚀 8_Boosting/                            ← Sequential Ensemble Boosting (AdaBoost & Tuned XGBoost)
+│   ├── 🚀 08_Boosting/                           ← Sequential Ensemble Boosting (AdaBoost & Tuned XGBoost)
 │   │   ├── 📓 Boosting_prac.ipynb & Boosting_solution.ipynb ← Exam Score Prediction, ANOVA Selection & 1,458-Fit `GridSearchCV`
 │   │   ├── 📄 Exam_Score_Prediction.csv          ← Student Exam Performance Dataset (20,000 Rows × 13 Columns)
 │   │   └── 📦 model.pkl & label_encoder.pkl      ← Tuned `XGBRegressor` Artifact & Saved `LabelEncoder`
 │   │
-│   ├── 🔍 9_K-Near_Neighbour_&_DBScan_clustering/ ← Unsupervised Clustering (K-Means vs. DBSCAN)
+│   ├── 🔍 09_K-Near_Neighbour_&_DBScan_clustering/ ← Unsupervised Clustering (K-Means vs. DBSCAN)
 │   │   └── 📓 DBSCAN.ipynb                       ← Non-Linear `make_moons` Clustering Comparison & Scatter Visualization
 │   │
 │   └── 🎬 10_NLP/                                ← Natural Language Processing & Content-Based Movie Recommender
@@ -300,7 +302,7 @@
 │           ├── 📄 movies.csv                     ← TMDB Movie Metadata Dataset (4,803 Movies × 24 Columns)
 │           └── 📦 df.pkl, indices.pkl, tfidf.pkl, tfidf_matrix.pkl ← Serialized DataFrame, Title Index & TF-IDF Matrix
 │
-├── 🧠 9 Deep Learning Demystified/                ← Neural Networks, TensorFlow/Keras, CNNs & Sequence Models (100% Complete)
+├── 🧠 09 Deep Learning Demystified/               ← Neural Networks, TensorFlow/Keras, CNNs & Sequence Models (100% Complete)
 │   ├── 🌱 1_Introduction/                        ← TensorFlow & Keras Sequential API Fundamentals
 │   │   └── 📓 DL_Tenserflow_Intro.ipynb          ← Iris Multi-Class Dense Network (`16 → 8 → 3`, SGD, 100 Epochs)
 │   │
@@ -320,9 +322,14 @@
 │       ├── 🧠 gru_model.keras                    ← Exported Best-Performing GRU Sequence Classifier (`0.9869` Spam F1)
 │       └── 📦 tokenizer.pkl, config.pkl, label_mapping.pkl ← Saved Tokenizer (`5,000` Vocab), Sequence Config & Label Map
 │
-└── 🧬 10 Generative Al Revolution/               ← Google Gemini API, Prompt Engineering & GenAI Apps (2% — In Progress)
+└── 🧬 10 Generative Al Revolution/               ← Google Gemini API, Conversational AI & Full-Stack GenAI Apps (5% — In Progress)
     ├── ⚡ MODULE - 1.0/                          ← First Gemini API Program (`google-genai`, `python-dotenv`, `gemini-3.1-flash-lite`)
-    └── 💬 MODULE - 1.1/                          ← Interactive CLI Prompt Loop (`main.py`)
+    ├── 💬 MODULE - 1.1/                          ← Interactive CLI Prompt Loop (`main.py`)
+    ├── 🧠 MODULE - 1.2/                          ← Multi-Turn Conversational CLI with In-Memory History (`main.py`)
+    ├── 🤖 MODULE - 1.3/                          ← Streamlit Multi-Turn AI Chat UI (`app.py`)
+    └── ✨ MODULE - 1.4/                          ← Aurelia — Full-Stack FastAPI + Gemini AI Chat Web App
+        ├── 🐍 main.py                            ← FastAPI Backend, UUID Session Store & `POST /chat` Endpoint
+        └── 🌐 static/                            ← Editorial Frontend (`index.html`, `app.js`, `styles.css`)
 ```
 
 ---
@@ -452,15 +459,15 @@
   - `13_Real_data_analysis_questions.sql`: Solving 15+ real-world analytical business questions (customer segmentation, cohort metrics, temporal signups, multi-condition filters)
   - `Practice.sql`: Self-contained database initialization script seeding a 20-customer database with complete demographic and temporal tracking
   - `Practice_Questions.pdf`: Comprehensive question reference bank for real-world SQL interview & problem-solving practice
-- ✅ **Relational Database Design, Keys & Multi-Table Joins (`7 Table Relationships & keys`)**:
+- ✅ **Relational Database Design, Keys & Multi-Table Joins (`07 Table Relationships & keys`)**:
   - Dimension & Fact Architecture: Modeling `customers`, `products`, `locations`, and `sales` tables
   - Key Constraints & Data Integrity: `SERIAL PRIMARY KEY`, `FOREIGN KEY ... REFERENCES`, retrofitting foreign keys onto existing tables (`cus_profile` via `ALTER TABLE`), `CHECK (quantity > 0)`, `UNIQUE`, `NOT NULL`
   - Multi-Table Joins: `INNER JOIN` and `LEFT JOIN` queries joining fact and dimension tables, alias conventions (`c`, `s`, `p`), multi-level aggregations (`SUM(quantity)` grouped by customer and product)
-- ✅ **Subqueries, Derived Tables & Correlated Queries (`8 Subqueries`)**:
+- ✅ **Subqueries, Derived Tables & Correlated Queries (`08 Subqueries`)**:
   - Multi-table realistic schema (`1_database_create.sql`): `locations`, `products`, `customers`, `customer_profiles`, and `sales` with `GENERATED BY DEFAULT AS IDENTITY PRIMARY KEY` & `CHECK` constraints
   - DML Subqueries (`2_subqueries_1.sql`): `INSERT ... SELECT ... WHERE NOT IN`, `SELECT ... WHERE IN`, `UPDATE ... WHERE IN`, and `DELETE ... WHERE IN`
   - Analytical Subqueries (`2_subqueries_2.sql`): Scalar `MAX()` filtering, `GROUP BY ... HAVING`, correlated scalar subqueries with `COALESCE()`, derived tables in `FROM` for Top-N rankings, `EXISTS` / `NOT EXISTS`, and per-customer latest purchase lookups
-- ✅ **Performance Tuning, Indexing & Views (`9 Indexing & Views`)**:
+- ✅ **Performance Tuning, Indexing & Views (`09 Indexing & Views`)**:
   - Large-scale synthetic benchmarks using `generate_series()` (100K and 2M rows) & `EXPLAIN (ANALYZE, BUFFERS)` query execution inspection
   - Index types: B-Tree, `HASH`, and `GIN` indexes
   - Virtual vs. cached views: `CREATE VIEW`, `CREATE MATERIALIZED VIEW`, and `REFRESH MATERIALIZED VIEW`
@@ -476,32 +483,32 @@
 
 ### 🤖 Machine Learning Unleashed — ✅ 100% Complete!
 
-- ✅ **Data Preprocessing & Exploratory Data Analysis (`1_Data_Preprocessing`)**:
+- ✅ **Data Preprocessing & Exploratory Data Analysis (`01_Data_Preprocessing`)**:
   - Dataset inspection, null auditing (`isnull().sum()`), and duplicate removal (`drop_duplicates()`) on `insurance.csv` (1,338 × 7) alongside `student-por.csv` (649 rows)
   - Distribution & skewness analysis (`histplot`, `kdeplot`, `log1p()` theory), categorical EDA (`countplot`, `barplot`, `boxplot`), One-Hot Encoding (`drop_first=True`), `StandardScaler`, and 80/20 `train_test_split`
-- ✅ **Linear, Ridge, Lasso & Polynomial Regression (`2_Linear_Regression`)**:
+- ✅ **Linear, Ridge, Lasso & Polynomial Regression (`02_Linear_Regression`)**:
   - Continuous target prediction on `Food_Delivery_Times.csv` (1,000 orders) and `USA_Housing.csv` (5,000 listings)
   - Evaluating `MAE`, `MSE`, and `R²` across OLS `LinearRegression` (`R² = 0.9180`), `Ridge` (`GridSearchCV` best `alpha=1`, `R² = 0.9180`), `Lasso`, and Polynomial Regression
   - Deployed interactive **Food Delivery Predictor** Streamlit app (`Project/app.py`) and saved housing price model (`Project 1/usa_house_price_model.pkl`)
-- ✅ **Logistic Regression & Statistical Feature Selection (`3_Logistic_Regression`)**:
+- ✅ **Logistic Regression & Statistical Feature Selection (`03_Logistic_Regression`)**:
   - Multi-class personality classification (`Ambivert`, `Extrovert`, `Introvert`) on `personality_synthetic_dataset.csv` (20,000 × 30) using One-Way ANOVA (`f_oneway`) to filter from 29 to 26 predictive features — achieving **99.75% test accuracy**
   - Binary medication adherence classification on `patient_adherence_dataset.csv` (5,000 rows, **62.90% accuracy**) with confusion matrices & classification reports
   - Built 26-slider **Personality Insights** Streamlit app (`Project/app.py`)
-- ✅ **K-Nearest Neighbors — Classification & Regression (`4_KNN`)**:
+- ✅ **K-Nearest Neighbors — Classification & Regression (`04_KNN`)**:
   - `KNeighborsClassifier` with `StandardScaler` on `heart.csv` (303 patients) and `k = 1..15` accuracy elbow analysis (`Heart Predict Project/`)
   - `KNeighborsRegressor` on `Student_performance_data.csv` (2,392 students, ANOVA selection, `k=4`, `R² = 0.9046`) and `Salary_dataset.csv` (`k=3`, `R² = 0.9407` / `0.9503` in `Salary_Pred_Project`)
-- ✅ **Gaussian Naive Bayes (`5_Naive_Bayes`)**:
+- ✅ **Gaussian Naive Bayes (`05_Naive_Bayes`)**:
   - Loan default risk classification on `loan_data.csv` (45,000 × 14) with `GaussianNB`, comparing raw baseline (**80.37% accuracy**) vs. IQR outlier-cleaned modeling (**85.16% accuracy**, exported to `Load_pred_project/Loan_pred.pkl`)
-- ✅ **Decision Trees & Hyperparameter Tuning (`6_Decision_Tree`)**:
+- ✅ **Decision Trees & Hyperparameter Tuning (`06_Decision_Tree`)**:
   - **Classification**: `DecisionTreeClassifier` + `RandomizedSearchCV` on `health_lifestyle_dataset.csv` (100,000 rows, improving accuracy from **61.48% → 75.07%**) and `drug200(DT).csv` (**100% tuned test accuracy**)
   - **Regression**: `DecisionTreeRegressor` + `RandomizedSearchCV` on CarDekho used cars (`cardekho_data (1).csv`, tuned `R² = 0.9052`) and `USA_Housing.csv` (tuned `R² = 0.7955`)
-- ✅ **Random Forest Bagging — `BiteClock-ML` (`7_Random Forest_(Bagging)`)**:
+- ✅ **Random Forest Bagging — `BiteClock-ML` (`07_Random Forest_(Bagging)`)**:
   - End-to-end bagging ensemble on `Food_Delivery_Times.csv` comparing Single Decision Tree (`R² = 0.49`) → Default Random Forest (`R² = 0.78`) → 100-iteration 5-fold `RandomizedSearchCV` 781-tree `RandomForestRegressor` (`R² = 0.79`, `MAE = 6.88 min`, `RMSE = 9.62 min`)
   - Deployed as a dark-mode Streamlit web app (`app.py` + `model_utils.py`) with live model sidebar specs and ETA transit/prep breakdown
-- ✅ **Boosting — AdaBoost & Tuned XGBoost (`8_Boosting`)**:
+- ✅ **Boosting — AdaBoost & Tuned XGBoost (`08_Boosting`)**:
   - Predicting student scores on `Exam_Score_Prediction.csv` (20,000 × 13) with correlation & One-Way ANOVA feature selection
   - Progressive benchmarking: `DecisionTreeRegressor` (`R² = 0.3986` / `0.3921`) → `AdaBoostRegressor` (`R² = 0.6730` / `0.6732`) → `XGBRegressor` (`R² = 0.6945` / `0.7004`) → 1,458-fit `GridSearchCV`-tuned `XGBRegressor` (`R² = 0.7310` / `0.7303`, `MAE = 7.95`)
-- ✅ **Unsupervised Clustering — K-Means & DBSCAN (`9_K-Near_Neighbour_&_DBScan_clustering`)**:
+- ✅ **Unsupervised Clustering — K-Means & DBSCAN (`09_K-Near_Neighbour_&_DBScan_clustering`)**:
   - Generated synthetic non-linear crescent data (`make_moons`, 500 samples, `noise=0.05`) and compared centroid-based `KMeans(n_clusters=2)` vs. density-based `DBSCAN(eps=0.2, min_samples=5)` via side-by-side Matplotlib cluster plots
 - ✅ **Natural Language Processing & Movie Recommender (`10_NLP`)**:
   - Tokenization (`sent_tokenize`, `word_tokenize` via `punkt_tab`), regex punctuation stripping, NLTK stopword removal & `WordNetLemmatizer` text normalization across `movies.csv` (4,803 raw → 4,772 clean movies)
@@ -521,13 +528,19 @@
   - Cleaned `combined_data.csv` (**83,448 emails**) using lowercasing, punctuation/URL removal, NLTK tokenization, English stopword filtering, Keras `Tokenizer(num_words=5000)`, and `pad_sequences(maxlen=500)`
   - Benchmarked `Embedding(5000, 32, mask_zero=True)` + `64`-unit recurrent models (`Adam`, `10` epochs) across 27,538 test emails: `SimpleRNN` (**97.75%** acc, `0.9786` F1) → `LSTM` (**98.32%** acc, `0.9841` F1) → **`GRU`** (**98.61%** acc, **`0.9869` Spam F1**), exporting `gru_model.keras`, `tokenizer.pkl`, `config.pkl`, and `label_mapping.pkl`
 
-### 🧬 Generative AI Revolution — 🔄 In Progress (2%)
+### 🧬 Generative AI Revolution — 🔄 In Progress (5%)
 
 - ✅ **Gemini API Basics (`MODULE - 1.0`)**:
   - Built an introductory Python script (`main.py`) using the `google-genai` SDK (`genai.Client`) and `python-dotenv` to query `gemini-3.1-flash-lite`
 - ✅ **Interactive Prompt CLI (`MODULE - 1.1`)**:
   - Implemented an interactive terminal prompt loop (`main.py`) accepting user input and printing formatted Gemini model responses
-- 🔄 *More Generative AI topics & projects coming soon (2% complete)*
+- ✅ **Multi-Turn Conversational CLI (`MODULE - 1.2`)**:
+  - Added stateful in-memory chat history (`message` list tracking `"user"` and `"AI"` turns) so `gemini-3.1-flash-lite` responds with prior conversation context
+- ✅ **Streamlit AI Chat Interface (`MODULE - 1.3`)**:
+  - Built a browser-based chat interface (`app.py`) with `st.chat_message`, `st.chat_input`, and `st.session_state.messages` wired to Gemini
+- ✅ **Aurelia — Full-Stack FastAPI + Gemini AI Chat Web App (`MODULE - 1.4`)**:
+  - Engineered a **FastAPI** backend (`main.py`) with `CORSMiddleware`, `StaticFiles`, UUID session management (`uuid4`), and structured Gemini `contents` history (`POST /chat`), paired with a custom dark/light HTML/CSS/JS frontend (`static/`) featuring Markdown & code-block rendering, `localStorage` chat history, starter prompts, stop/retry controls, and customizable preferences
+- 🔄 *More Generative AI topics & projects coming soon (5% complete)*
 
 ### 🔮 Upcoming Modules
 - ⏳ MLOps & Deployment
@@ -553,7 +566,7 @@
 | 🗄️ **SQL Intelligence** | `████████████████████` 100% | ✅ Completed |
 | 🤖 **Machine Learning Unleashed** | `████████████████████` 100% | ✅ Completed |
 | 🧠 **Deep Learning Demystified** | `████████████████████` 100% | ✅ Completed |
-| 🧬 **Generative AI Revolution** | `█░░░░░░░░░░░░░░░░░░░` 2% | 🔄 In Progress |
+| 🧬 **Generative AI Revolution** | `█░░░░░░░░░░░░░░░░░░░` 5% | 🔄 In Progress |
 | ⚙️ **MLOps & Deployment** | `░░░░░░░░░░░░░░░░░░░░` 0% | 🔜 Upcoming |
 | 🎙️ **Live Sessions** | `░░░░░░░░░░░░░░░░░░░░` 0% | 🔜 Upcoming |
 
@@ -572,7 +585,7 @@
 - 🏆 Final match winner announced at the end
 
 ```bash
-cd "1 Python Powerhouse/Loops in Python/Project"
+cd "01 Python Powerhouse/Loops in Python/Project"
 pip install colorama
 python Stone_Paper_Scisor_game.py
 ```
@@ -590,7 +603,7 @@ python Stone_Paper_Scisor_game.py
 - 🛡️ Built with `pathlib` and `os` — no external dependencies
 
 ```bash
-cd "1 Python Powerhouse/Exception and File handling/Project/File & Folder Handling"
+cd "01 Python Powerhouse/Exception and File handling/Project/File & Folder Handling"
 python main.py
 ```
 
@@ -609,7 +622,7 @@ python main.py
 - 🆔 Auto-generated unique Book & Member IDs
 
 ```bash
-cd "1 Python Powerhouse/Object Oriented Programming/project/Library Management"
+cd "01 Python Powerhouse/Object Oriented Programming/project/Library Management"
 python main.py
 ```
 
@@ -628,7 +641,7 @@ python main.py
 - 762 lines of pure Python UI code!
 
 ```bash
-cd "1 Python Powerhouse/Object Oriented Programming/project/Library Management UI"
+cd "01 Python Powerhouse/Object Oriented Programming/project/Library Management UI"
 pip install nicegui
 python app.py
 ```
@@ -645,7 +658,7 @@ python app.py
 - ⚡ Zero hardcoded line conditions — pure array math!
 
 ```bash
-cd "2 Numpy Ninja/Project"
+cd "02 Numpy Ninja/Project"
 python Tic_Tac_Toe.py
 ```
 
@@ -661,7 +674,7 @@ python Tic_Tac_Toe.py
 - 🔄 Single-click board reset and player customization
 
 ```bash
-cd "2 Numpy Ninja/Project"
+cd "02 Numpy Ninja/Project"
 pip install numpy nicegui
 python main.py
 ```
@@ -680,7 +693,7 @@ python main.py
 - 📁 Complete Structured Workflow (`1_Questions`, `2_Answers`, `3_Practice` notebooks)
 
 ```bash
-cd "3 Pandas Playground/Project/1/2_Answers"
+cd "03 Pandas Playground/Project/1/2_Answers"
 jupyter notebook "Stud Sol.ipynb"
 ```
 
@@ -698,7 +711,7 @@ jupyter notebook "Stud Sol.ipynb"
 - 📊 Product Inventory Insights (analyzing `in_stock`, `pre_order`, and `limited_stock` products)
 
 ```bash
-cd "3 Pandas Playground/Project/2"
+cd "03 Pandas Playground/Project/2"
 jupyter notebook "practice_file(1).ipynb"
 ```
 
@@ -717,7 +730,7 @@ jupyter notebook "practice_file(1).ipynb"
 - 🗺️ **Multivariate Matrix & Heatmaps**: Uncovering correlations among all numerical variables using `pairplot()` and Seaborn `heatmap()`
 
 ```bash
-cd "4 Visual Intelligence Data Visualization/Project"
+cd "04 Visual Intelligence Data Visualization/Project"
 jupyter notebook "Project_practice file.ipynb"
 ```
 
@@ -734,7 +747,7 @@ jupyter notebook "Project_practice file.ipynb"
 - 📈 **Pivot Tables & Visual Charts**: Custom Excel charts summarizing match outcomes and scoring distributions
 
 ```bash
-cd "5 Excel Intelligence/Project1/IPL Dashboard"
+cd "05 Excel Intelligence/Project1/IPL Dashboard"
 # Open IPL Dashboard.xlsx in Microsoft Excel
 ```
 
@@ -751,7 +764,7 @@ cd "5 Excel Intelligence/Project1/IPL Dashboard"
 - 💼 **Satisfaction & Salary Analysis**: Correlation between job satisfaction levels, income slabs, and employee departure
 
 ```bash
-cd "5 Excel Intelligence/Project2/HR Attrition"
+cd "05 Excel Intelligence/Project2/HR Attrition"
 # Open HR Attrition project.xlsx in Microsoft Excel
 ```
 
@@ -768,7 +781,7 @@ cd "5 Excel Intelligence/Project2/HR Attrition"
 - 🎛️ **Interactive Pivot Dashboards**: Dynamic slicer controls for real-time slicing by region, segment, and timeline
 
 ```bash
-cd "5 Excel Intelligence/Project3 (Extra)/Sales Dashboard"
+cd "05 Excel Intelligence/Project3 (Extra)/Sales Dashboard"
 # Open Sale_Dashboard.xlsx in Microsoft Excel
 ```
 
@@ -792,7 +805,7 @@ cd "5 Excel Intelligence/Project3 (Extra)/Sales Dashboard"
 - 📈 **Interactive Power BI Dashboard (`Job_Market_Dashboard.pbix`)**: Rich visual reports, executive KPI cards, skill-to-job mappings, and dynamic multi-slicer filtering
 
 ```bash
-cd "6 Power BI Prodigy/Project 1"
+cd "06 Power BI Prodigy/Project 1"
 # Open Job_Market_Dashboard.pbix in Microsoft Power BI Desktop
 ```
 
@@ -824,7 +837,7 @@ cd "6 Power BI Prodigy/Project 1"
   - Dynamic multi-select slicers for time periods, store divisions, and payment channels
 
 ```bash
-cd "6 Power BI Prodigy/Project 2"
+cd "06 Power BI Prodigy/Project 2"
 # Open Ecommerce_Dashboard.pbix in Microsoft Power BI Desktop
 ```
 
@@ -846,7 +859,7 @@ cd "6 Power BI Prodigy/Project 2"
 - 📈 **Interactive Power BI Dashboard (`Lamborghini_Rev_Analytics.pbix`)**: Dynamic model slicers, price-to-performance scatter analytics, annual delivery breakdowns, and executive KPI scorecards
 
 ```bash
-cd "6 Power BI Prodigy/Project 3 (Extra)"
+cd "06 Power BI Prodigy/Project 3 (Extra)"
 # Open Lamborghini_Rev_Analytics.pbix in Microsoft Power BI Desktop
 ```
 
@@ -857,24 +870,24 @@ cd "6 Power BI Prodigy/Project 3 (Extra)"
 > An end-to-end relational database engineering and analytical querying module built in PostgreSQL — spanning relational modeling, foreign keys, joins, nested & correlated subqueries, B-Tree/HASH/GIN indexing, materialized views, ACID transactions, and JSONB document querying.
 
 **Features:**
-- 🏛️ **Normalized Relational Architecture & Multi-Table Joins (`7 Table Relationships & keys`)**:
+- 🏛️ **Normalized Relational Architecture & Multi-Table Joins (`07 Table Relationships & keys`)**:
   - Core entities (`customers`, `products`, `locations`, `sales`) with `SERIAL PRIMARY KEY`, `FOREIGN KEY ... REFERENCES`, `CHECK (quantity > 0)`, `UNIQUE`, and `NOT NULL`
   - Retrofitting foreign key constraints onto existing tables (`cus_profile` via `ALTER TABLE ... ADD CONSTRAINT`) and comparative `INNER JOIN` / `LEFT JOIN` analytics
-- 🔎 **Subqueries, Derived Tables & Realistic Courses/Sales DB (`8 Subqueries`)**:
+- 🔎 **Subqueries, Derived Tables & Realistic Courses/Sales DB (`08 Subqueries`)**:
   - 5-table relational database (`locations`, `products`, `customers`, `customer_profiles`, `sales`) with `GENERATED BY DEFAULT AS IDENTITY` and `CHECK` constraints
   - DML subqueries (`INSERT ... NOT IN`, `UPDATE ... IN`, `DELETE ... IN`), scalar `MAX()` filters, `GROUP BY ... HAVING`, correlated `COALESCE()` subqueries, derived tables in `FROM`, and `EXISTS` / `NOT EXISTS`
-- ⚡ **Indexing, Query Plans & Materialized Views (`9 Indexing & Views`)**:
+- ⚡ **Indexing, Query Plans & Materialized Views (`09 Indexing & Views`)**:
   - Benchmarking 100K-row and 2M-row synthetic tables (`generate_series()` + `md5(random()::text)`) with `EXPLAIN (ANALYZE, BUFFERS)`
   - Creating B-Tree, `HASH`, and `GIN` indexes alongside standard `VIEW`s and refreshable `MATERIALIZED VIEW`s
 - 🔒 **ACID Transactions & Semi-Structured JSONB (`10 Transaction & ACID`, `11 JSON & JSONB`)**:
   - Transaction lifecycle management with `BEGIN`, `COMMIT`, `ROLLBACK`, `SAVEPOINT`, `ROLLBACK TO SAVEPOINT`, and `RELEASE SAVEPOINT`
   - Storing and querying nested JSONB preferences (`->`, `?`, and `@>` containment operators)
-- 🧮 **Built-in Functions & 15+ Real-World Queries (`5` & `6 Practice`)**:
+- 🧮 **Built-in Functions & 15+ Real-World Queries (`05` & `06 Practice`)**:
   - Aggregations, `CASE WHEN` binning, Temporal (`EXTRACT`, `AGE`, `DATE_TRUNC`), Math, String functions, runnable `Practice.sql`, and `Practice_Questions.pdf`
 
 ```bash
 # Connect to PostgreSQL via psql or pgAdmin and run any module script:
-cd "7 SQL Intelligence/8 Subqueries"
+cd "07 SQL Intelligence/08 Subqueries"
 psql -U postgres -d postgres -f 1_database_create.sql
 ```
 
@@ -897,7 +910,7 @@ psql -U postgres -d postgres -f 1_database_create.sql
   5. 📈 **Analytics & Reports**: *Sales Summary* trend chart, *Sales by Date Range*, *Top 10 Selling Products* leaderboard & Altair bar chart, *Low Stock Alert* reorder watchlist (`Critical <=3` / `Low <10`), and *Customer Purchase History*
 
 ```bash
-cd "7 SQL Intelligence/12 Project 1"
+cd "07 SQL Intelligence/12 Project 1"
 pip install streamlit altair pandas psycopg2-binary
 
 # Launch the Streamlit Web Dashboard:
@@ -909,7 +922,7 @@ python main.py
 
 ---
 
-### 🧹 Insurance Cost Data Preprocessing & EDA — Machine Learning (`1_Data_Preprocessing`)
+### 🧹 Insurance Cost Data Preprocessing & EDA — Machine Learning (`01_Data_Preprocessing`)
 
 > A complete end-to-end **Data Preprocessing, Exploratory Data Analysis (EDA) & Feature Engineering** workflow on the Medical Insurance dataset (`insurance.csv`, 1,338 records × 7 columns) preparing clean, encoded, and scaled inputs for Machine Learning models.
 
@@ -921,14 +934,14 @@ python main.py
 - 📁 **Structured 3-Stage Workflow**: `1_Question_File` (41 cells), `2_Answer_file` (41 cells), `3_Practice_file` (48-cell hands-on practice), and `Dataset/` (`insurance.csv`, `student-por.csv`)
 
 ```bash
-cd "8 Machine Learning Unleashed/1_Data_Preprocessing"
+cd "08 Machine Learning Unleashed/01_Data_Preprocessing"
 pip install numpy pandas matplotlib seaborn scikit-learn jupyter
 jupyter notebook
 ```
 
 ---
 
-### 🍔 Food Delivery Predictor & Housing Price Regressor — Linear & Ridge Regression (`2_Linear_Regression`)
+### 🍔 Food Delivery Predictor & Housing Price Regressor — Linear & Ridge Regression (`02_Linear_Regression`)
 
 > A regression modeling module covering **OLS Linear Regression, Ridge, Lasso, and Polynomial Regression** on food delivery times and USA housing prices — featuring a custom **Streamlit Food Delivery Time Predictor** (`Project/app.py`).
 
@@ -938,14 +951,14 @@ jupyter notebook
 - 📕 **Reference Material**: Includes `Linear Regression.pdf` alongside guided notebooks for regularization and polynomial feature exploration
 
 ```bash
-cd "8 Machine Learning Unleashed/2_Linear_Regression/Project"
+cd "08 Machine Learning Unleashed/02_Linear_Regression/Project"
 pip install streamlit pandas scikit-learn
 streamlit run app.py
 ```
 
 ---
 
-### 🧠 Personality Insights & Patient Adherence Classifier — Logistic Regression (`3_Logistic_Regression`)
+### 🧠 Personality Insights & Patient Adherence Classifier — Logistic Regression (`03_Logistic_Regression`)
 
 > A multi-class and binary **Logistic Regression** suite applying **One-Way ANOVA (`f_oneway`)** statistical feature selection, `StandardScaler`, and `LabelEncoder` — packaged into a 26-question dark-theme **Personality Insights Streamlit App**.
 
@@ -955,34 +968,34 @@ streamlit run app.py
 - 🏥 **Patient Adherence Homework (`Logisticc Regression HW`)**: Binary classification on `patient_adherence_dataset.csv` (5,000 records, **62.90% accuracy**, exported to `Project 1/model.pkl`)
 
 ```bash
-cd "8 Machine Learning Unleashed/3_Logistic_Regression"
+cd "08 Machine Learning Unleashed/03_Logistic_Regression"
 jupyter notebook logistic_solutions.ipynb
 ```
 
 ---
 
-### 🎯 Heart Disease, Loan Default & Decision Tree Suite — KNN, Naive Bayes & Trees (`4_KNN`, `5_Naive_Bayes`, `6_Decision_Tree`)
+### 🎯 Heart Disease, Loan Default & Decision Tree Suite — KNN, Naive Bayes & Trees (`04_KNN`, `05_Naive_Bayes`, `06_Decision_Tree`)
 
 > A multi-algorithm supervised ML collection spanning **distance-based KNN**, **probabilistic Gaussian Naive Bayes**, and **hyperparameter-tuned Decision Trees** across 6 real-world classification and regression datasets.
 
 **Highlights:**
-- ❤️ **KNN Classification & Regression (`4_KNN`)**:
+- ❤️ **KNN Classification & Regression (`04_KNN`)**:
   - Heart Disease Classifier (`heart.csv`, 303 patients, `StandardScaler` + `k=1..15` accuracy tuning → `Heart Predict Project/`)
   - Student GPA Regressor (`Student_performance_data.csv`, 2,392 students, ANOVA feature selection, `k=4`, `R² = 0.9046` → `Stu_perf_Project/`) & Salary Regressor (`Salary_dataset.csv`, `k=3`, `R² = 0.9503` in `Salary_Pred_Project/`)
-- 💳 **Gaussian Naive Bayes Loan Default (`5_Naive_Bayes`)**:
+- 💳 **Gaussian Naive Bayes Loan Default (`05_Naive_Bayes`)**:
   - Modeled 45,000 loan records (`loan_data.csv`), demonstrating how IQR outlier removal lifted `GaussianNB` test accuracy from **80.37% → 85.16%** (`Load_pred_project/Loan_pred.pkl`)
-- 🌳 **Decision Trees with `RandomizedSearchCV` (`6_Decision_Tree`)**:
+- 🌳 **Decision Trees with `RandomizedSearchCV` (`06_Decision_Tree`)**:
   - **Classification**: Health Lifestyle risk (`health_lifestyle_dataset.csv`, 100,000 rows, tuned `75.07%` vs. `61.48%` baseline → `Health_diases_yes_no_Project/`) & Drug prescription (`drug200(DT).csv`, `100%` tuned test accuracy → `Drug_Predict_Project/`)
   - **Regression**: CarDekho resale price (`cardekho_data (1).csv`, tuned `R² = 0.9052` → `Car_Price_Predict_Project/`) & USA Housing (`USA_Housing.csv`, tuned `R² = 0.7955` → `House_Price_predict_Project/`)
 
 ```bash
-cd "8 Machine Learning Unleashed/6_Decision_Tree"
+cd "08 Machine Learning Unleashed/06_Decision_Tree"
 jupyter notebook
 ```
 
 ---
 
-### 🛵 BiteClock (`BiteClock-ML`) — Food Delivery ETA Predictor (`7_Random Forest_(Bagging)`)
+### 🛵 BiteClock (`BiteClock-ML`) — Food Delivery ETA Predictor (`07_Random Forest_(Bagging)`)
 
 > A production-styled dark-mode **Streamlit ML Web Application** powered by a **781-tree `RandomForestRegressor` Bagging ensemble** trained on `Food_Delivery_Times.csv` (`1,000` orders), with modular inference utilities (`model_utils.py`) and live sidebar model inspection.
 
@@ -992,17 +1005,17 @@ jupyter notebook
   - Default `RandomForestRegressor`: `MAE = 7.06 min` | `RMSE = 10.01 min` | `R² = 0.78`
   - **Tuned `RandomForestRegressor` (100-iter, 5-fold `RandomizedSearchCV`)**: `MAE = 6.88 min` | `RMSE = 9.62 min` | **`R² = 0.79`** (`n_estimators=781`, `max_depth=11`, `max_features=3`, `min_samples_split=3`, `min_samples_leaf=3`)
 - ⚡ **Live Streamlit Dashboard (`app.py` + `model_utils.py`)**: Displays total **Estimated Delivery Time**, **Preparation Time**, **Estimated Transit Time**, expandable input summaries, and sidebar `LabelEncoder` mappings
-- 📸 **Project Assets**: Dedicated [`README.md`](8%20Machine%20Learning%20Unleashed/7_Random%20Forest_%28Bagging%29/README.md), `.streamlit/config.toml`, `requirements.txt`, and UI screenshots in `Assests/`
+- 📸 **Project Assets**: Dedicated [`README.md`](08%20Machine%20Learning%20Unleashed/07_Random%20Forest_%28Bagging%29/README.md), `.streamlit/config.toml`, `requirements.txt`, and UI screenshots in `Assests/`
 
 ```bash
-cd "8 Machine Learning Unleashed/7_Random Forest_(Bagging)"
+cd "08 Machine Learning Unleashed/07_Random Forest_(Bagging)"
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
 ---
 
-### 🚀 Exam Score Predictor — AdaBoost & Tuned XGBoost (`8_Boosting`)
+### 🚀 Exam Score Predictor — AdaBoost & Tuned XGBoost (`08_Boosting`)
 
 > A sequential ensemble boosting workflow predicting student exam scores on `Exam_Score_Prediction.csv` (**20,000 records × 13 columns**) — systematically comparing Decision Trees, AdaBoost, default XGBoost, and **1,458-fit `GridSearchCV`-tuned XGBoost**.
 
@@ -1016,14 +1029,14 @@ streamlit run app.py
 - 💾 **Exported Artifacts**: Tuned model (`model.pkl`) and encoder (`label_encoder.pkl`)
 
 ```bash
-cd "8 Machine Learning Unleashed/8_Boosting"
+cd "08 Machine Learning Unleashed/08_Boosting"
 pip install numpy pandas matplotlib seaborn scipy scikit-learn xgboost jupyter
 jupyter notebook Boosting_prac.ipynb
 ```
 
 ---
 
-### 🔍 Unsupervised Clustering — K-Means vs. DBSCAN (`9_K-Near_Neighbour_&_DBScan_clustering`)
+### 🔍 Unsupervised Clustering — K-Means vs. DBSCAN (`09_K-Near_Neighbour_&_DBScan_clustering`)
 
 > A hands-on unsupervised learning experiment comparing centroid-based **K-Means** against density-based **DBSCAN** clustering on non-linear two-moons geometry (`DBSCAN.ipynb`).
 
@@ -1033,7 +1046,7 @@ jupyter notebook Boosting_prac.ipynb
 - 🎨 **Side-by-Side Cluster Visualization**: Plots both cluster assignments in dual Matplotlib subplots (`figsize=(12, 5)`, `cmap='rainbow'`), highlighting DBSCAN's strength on arbitrarily shaped clusters
 
 ```bash
-cd "8 Machine Learning Unleashed/9_K-Near_Neighbour_&_DBScan_clustering"
+cd "08 Machine Learning Unleashed/09_K-Near_Neighbour_&_DBScan_clustering"
 pip install numpy matplotlib scikit-learn jupyter
 jupyter notebook DBSCAN.ipynb
 ```
@@ -1051,7 +1064,7 @@ jupyter notebook DBSCAN.ipynb
 - 💾 **Exported Model Artifacts (`Movie_Recommdation_system/`)**: Saves `df.pkl`, `indices.pkl`, `tfidf.pkl`, and `tfidf_matrix.pkl` alongside `movies.csv` for downstream inference
 
 ```bash
-cd "8 Machine Learning Unleashed/10_NLP"
+cd "08 Machine Learning Unleashed/10_NLP"
 pip install numpy pandas matplotlib seaborn nltk scikit-learn jupyter
 jupyter notebook Movie_Recomdation.ipynb
 ```
@@ -1068,7 +1081,7 @@ jupyter notebook Movie_Recomdation.ipynb
 - 📈 **Evaluation & Artifacts**: Reaches **`R² = 0.8527`** (`MAE = 181.73`, `MSE = 74,832.09`) on the 20% test split and exports `laptop_price_model.keras`, `laptop_price_model.h5`, `dropdowns.pkl`, `model_columns.pkl`, and `scaler.pkl`
 
 ```bash
-cd "9 Deep Learning Demystified/2_ANN"
+cd "09 Deep Learning Demystified/2_ANN"
 pip install numpy pandas matplotlib seaborn scikit-learn tensorflow jupyter
 jupyter notebook ANN_Practice_file.ipynb
 ```
@@ -1085,7 +1098,7 @@ jupyter notebook ANN_Practice_file.ipynb
 - 🎯 **Test Performance & Saved Models**: Trained with `Adam`, `binary_crossentropy`, and `EarlyStopping(patience=3, restore_best_weights=True)` — achieving **`96.33%` test accuracy** (`0.0950` test loss) on 2,698 unseen test images (`fruit_classifier_model.keras`, `fruit_classifier_model.h5`, and baseline `fruits_classification_model.keras`)
 
 ```bash
-cd "9 Deep Learning Demystified/3_CNN"
+cd "09 Deep Learning Demystified/3_CNN"
 pip install numpy pandas matplotlib seaborn tensorflow kagglehub jupyter
 jupyter notebook CNN_Que_practice.ipynb
 ```
@@ -1105,9 +1118,57 @@ jupyter notebook CNN_Que_practice.ipynb
 - 💾 **Exported Deployment Artifacts**: Saves the winning `gru_model.keras` alongside `tokenizer.pkl`, `config.pkl`, and `label_mapping.pkl`
 
 ```bash
-cd "9 Deep Learning Demystified/4_RNN_LSTM_GRU"
+cd "09 Deep Learning Demystified/4_RNN_LSTM_GRU"
 pip install numpy pandas matplotlib nltk scikit-learn tensorflow jupyter
 jupyter notebook EmailSpam.ipynb
+```
+
+---
+
+### 💬 Gemini Multi-Turn Chatbots — CLI & Streamlit (`MODULE - 1.2` & `MODULE - 1.3`)
+
+> Progressive conversational AI apps powered by the **Google Gemini API (`google-genai`, `gemini-3.1-flash-lite`)**, evolving from stateful terminal chat history (`MODULE - 1.2`) to a browser-based **Streamlit** chat interface (`MODULE - 1.3`).
+
+**Features:**
+- 🧠 **Stateful Multi-Turn CLI (`MODULE - 1.2/main.py`)**: Tracks `user` and `AI` turns in an in-memory `message` history list so Gemini responds with full conversational context
+- 🤖 **Streamlit Chat Interface (`MODULE - 1.3/app.py`)**: Interactive web chat built with `st.chat_message`, `st.chat_input`, and `st.session_state.messages`
+- 🔐 **Secure API Config**: Loads `GEMINI_API_KEY` from `.env` via `python-dotenv`
+
+```bash
+# Multi-Turn CLI Chatbot
+cd "10 Generative Al Revolution/MODULE - 1.2"
+pip install google-genai python-dotenv
+python main.py
+
+# Or launch the Streamlit Gemini Chat UI
+cd "../MODULE - 1.3"
+pip install streamlit google-genai python-dotenv
+streamlit run app.py
+```
+
+---
+
+### ✨ Aurelia — Full-Stack FastAPI + Gemini AI Chat Web App (`MODULE - 1.4`)
+
+> A calm, editorial **full-stack AI chat web application** pairing a **FastAPI** backend (`main.py`) and **Google Gemini (`gemini-3.1-flash-lite`)** with a bespoke dark/light HTML, CSS, and vanilla JavaScript frontend (`static/`).
+
+**Features:**
+- ⚡ **FastAPI Backend (`main.py`)**:
+  - `POST /chat` endpoint backed by `ChatRequest` (Pydantic), `uuid4()` session tracking, per-session server-side `chat_history`, and structured Gemini `contents` (`user` / `model` roles)
+  - `CORSMiddleware`, `StaticFiles` mounting `/static`, and `GET /` serving `static/index.html`
+- 🎨 **Editorial UI & Dual Themes (`static/index.html`, `styles.css`)**:
+  - Responsive collapsible sidebar with saved chat sessions persisted in `localStorage` (*New Chat*, *Delete*, *Clear All*)
+  - Toggleable **Dark (*Midnight Editorial Studio*)** & **Light (*Crisp Daylight Paper*)** themes
+  - Welcome screen with 4 starter prompt cards, live status pill, typing indicator, **Stop** generation (`AbortController`), and error banner with **Try Again**
+- 📝 **Rich Client Features (`static/app.js`)**:
+  - Custom safe Markdown renderer supporting headings, lists, blockquotes, tables, links, inline code, and syntax-labeled code blocks with one-click **Copy** buttons
+  - **Preferences** modal for customizing the assistant display name and backend endpoint URL
+
+```bash
+cd "10 Generative Al Revolution/MODULE - 1.4"
+pip install fastapi uvicorn google-genai python-dotenv
+uvicorn main:app --reload
+# Open http://127.0.0.1:8000 in your browser (requires GEMINI_API_KEY in .env)
 ```
 
 ---
@@ -1128,6 +1189,8 @@ jupyter notebook EmailSpam.ipynb
 ![NLTK](https://img.shields.io/badge/NLTK-NLP-154f3c?style=for-the-badge&logo=python&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -1157,35 +1220,42 @@ python -m venv venv
 source venv/bin/activate      # On Windows: venv\Scripts\activate
 
 # 4. Install dependencies
-pip install numpy pandas scipy colorama nicegui matplotlib seaborn streamlit altair psycopg2-binary scikit-learn xgboost nltk tensorflow
+pip install numpy pandas scipy colorama nicegui matplotlib seaborn streamlit altair psycopg2-binary scikit-learn xgboost nltk tensorflow google-genai python-dotenv fastapi uvicorn
 
 # 5. Run any exercise or project!
 # NumPy Web UI Project
-python "2 Numpy Ninja/Project/main.py"
+python "02 Numpy Ninja/Project/main.py"
 
 # Smart Inventory & Billing System (PostgreSQL + Streamlit POS App)
-streamlit run "7 SQL Intelligence/12 Project 1/app.py"
+streamlit run "07 SQL Intelligence/12 Project 1/app.py"
 
 # BiteClock-ML Food Delivery ETA Predictor (Random Forest + Streamlit)
-streamlit run "8 Machine Learning Unleashed/7_Random Forest_(Bagging)/app.py"
+streamlit run "08 Machine Learning Unleashed/07_Random Forest_(Bagging)/app.py"
 
 # Movie Recommendation System (NLP + TF-IDF)
-jupyter notebook "8 Machine Learning Unleashed/10_NLP/Movie_Recomdation.ipynb"
+jupyter notebook "08 Machine Learning Unleashed/10_NLP/Movie_Recomdation.ipynb"
 
 # Laptop Price Predictor (ANN Regression)
-jupyter notebook "9 Deep Learning Demystified/2_ANN/ANN_Practice_file.ipynb"
+jupyter notebook "09 Deep Learning Demystified/2_ANN/ANN_Practice_file.ipynb"
 
 # Fruit Freshness Classifier (CNN Image Classification)
-jupyter notebook "9 Deep Learning Demystified/3_CNN/CNN_Que_practice.ipynb"
+jupyter notebook "09 Deep Learning Demystified/3_CNN/CNN_Que_practice.ipynb"
 
 # Email Spam Classifier (SimpleRNN vs. LSTM vs. GRU)
-jupyter notebook "9 Deep Learning Demystified/4_RNN_LSTM_GRU/EmailSpam.ipynb"
+jupyter notebook "09 Deep Learning Demystified/4_RNN_LSTM_GRU/EmailSpam.ipynb"
 
 # Machine Learning Data Preprocessing Notebook
-jupyter notebook "8 Machine Learning Unleashed/1_Data_Preprocessing/3_Practice_file/DataPreprocessingClass.ipynb"
+jupyter notebook "08 Machine Learning Unleashed/01_Data_Preprocessing/3_Practice_file/DataPreprocessingClass.ipynb"
+
+# Gemini Multi-Turn Chat UI (Streamlit)
+streamlit run "10 Generative Al Revolution/MODULE - 1.3/app.py"
+
+# Aurelia — Full-Stack FastAPI + Gemini AI Chat App (run from MODULE - 1.4 folder)
+cd "10 Generative Al Revolution/MODULE - 1.4"
+uvicorn main:app --reload
 
 # Or execute SQL scripts in PostgreSQL / pgAdmin:
-# Open "7 SQL Intelligence/8 Subqueries/1_database_create.sql" in pgAdmin or run via psql
+# Open "07 SQL Intelligence/08 Subqueries/1_database_create.sql" in pgAdmin or run via psql
 ```
 
 ---
